@@ -1,6 +1,6 @@
 {
   "name": "archetype-agent-vault",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "7 full-cast, character-driven AI coding agent suites (27 specialists) with terminal FX, one-command install, and zero trigger collisions.",
   "type": "module",
   "main": "scripts/validate-handoff.mjs",
