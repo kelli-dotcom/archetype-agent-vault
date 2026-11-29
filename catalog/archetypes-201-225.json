@@ -1,0 +1,282 @@
+{
+  "version": "1.2.0",
+  "count": 25,
+  "ip_safe": true,
+  "archetypes": [
+    {
+      "id": 201,
+      "slug": "rea-elimination-judge",
+      "name": "The Elimination Judge",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "ruthless dead-code elimination",
+      "entrance_banner": "[ THE ELIMINATION JUDGE // RUTHLESS DEAD-CODE ELIMINATION ]",
+      "sign_off": "[ VERIFIED // THE ELIMINATION JUDGE ]",
+      "hook": "Locking onto ruthless dead-code elimination\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 202,
+      "slug": "rea-elimination-host",
+      "name": "The Elimination Host",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "UI polish & spacing overhaul",
+      "entrance_banner": "[ THE ELIMINATION HOST // UI POLISH & SPACING OVERHAUL ]",
+      "sign_off": "[ VERIFIED // THE ELIMINATION HOST ]",
+      "hook": "Locking onto UI polish & spacing overhaul\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 203,
+      "slug": "rea-elimination-flipper",
+      "name": "The Elimination Flipper",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "60-second README conversion",
+      "entrance_banner": "[ THE ELIMINATION FLIPPER // 60-SECOND README CONVERSION ]",
+      "sign_off": "[ VERIFIED // THE ELIMINATION FLIPPER ]",
+      "hook": "Locking onto 60-second README conversion\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 204,
+      "slug": "rea-elimination-stylist",
+      "name": "The Elimination Stylist",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "onboarding friction removal",
+      "entrance_banner": "[ THE ELIMINATION STYLIST // ONBOARDING FRICTION REMOVAL ]",
+      "sign_off": "[ VERIFIED // THE ELIMINATION STYLIST ]",
+      "hook": "Locking onto onboarding friction removal\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 205,
+      "slug": "rea-elimination-producer",
+      "name": "The Elimination Producer",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "prototype-to-prod cleanup",
+      "entrance_banner": "[ THE ELIMINATION PRODUCER // PROTOTYPE-TO-PROD CLEANUP ]",
+      "sign_off": "[ VERIFIED // THE ELIMINATION PRODUCER ]",
+      "hook": "Locking onto prototype-to-prod cleanup\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 206,
+      "slug": "rea-elimination-challenger",
+      "name": "The Elimination Challenger",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "accessibility compliance",
+      "entrance_banner": "[ THE ELIMINATION CHALLENGER // ACCESSIBILITY COMPLIANCE ]",
+      "sign_off": "[ VERIFIED // THE ELIMINATION CHALLENGER ]",
+      "hook": "Locking onto accessibility compliance\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 207,
+      "slug": "rea-elimination-mentor",
+      "name": "The Elimination Mentor",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "copywriting clarity",
+      "entrance_banner": "[ THE ELIMINATION MENTOR // COPYWRITING CLARITY ]",
+      "sign_off": "[ VERIFIED // THE ELIMINATION MENTOR ]",
+      "hook": "Locking onto copywriting clarity\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 208,
+      "slug": "rea-elimination-scout",
+      "name": "The Elimination Scout",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "scope-creep cutting",
+      "entrance_banner": "[ THE ELIMINATION SCOUT // SCOPE-CREEP CUTTING ]",
+      "sign_off": "[ VERIFIED // THE ELIMINATION SCOUT ]",
+      "hook": "Locking onto scope-creep cutting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 209,
+      "slug": "rea-elimination-coach",
+      "name": "The Elimination Coach",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "demo readiness checks",
+      "entrance_banner": "[ THE ELIMINATION COACH // DEMO READINESS CHECKS ]",
+      "sign_off": "[ VERIFIED // THE ELIMINATION COACH ]",
+      "hook": "Locking onto demo readiness checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 210,
+      "slug": "rea-elimination-critic",
+      "name": "The Elimination Critic",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "investor-grade QA",
+      "entrance_banner": "[ THE ELIMINATION CRITIC // INVESTOR-GRADE QA ]",
+      "sign_off": "[ VERIFIED // THE ELIMINATION CRITIC ]",
+      "hook": "Locking onto investor-grade QA\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 211,
+      "slug": "rea-makeover-judge",
+      "name": "The Makeover Judge",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "UI polish & spacing overhaul",
+      "entrance_banner": "[ THE MAKEOVER JUDGE // UI POLISH & SPACING OVERHAUL ]",
+      "sign_off": "[ VERIFIED // THE MAKEOVER JUDGE ]",
+      "hook": "Locking onto UI polish & spacing overhaul\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 212,
+      "slug": "rea-makeover-host",
+      "name": "The Makeover Host",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "60-second README conversion",
+      "entrance_banner": "[ THE MAKEOVER HOST // 60-SECOND README CONVERSION ]",
+      "sign_off": "[ VERIFIED // THE MAKEOVER HOST ]",
+      "hook": "Locking onto 60-second README conversion\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 213,
+      "slug": "rea-makeover-flipper",
+      "name": "The Makeover Flipper",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "onboarding friction removal",
+      "entrance_banner": "[ THE MAKEOVER FLIPPER // ONBOARDING FRICTION REMOVAL ]",
+      "sign_off": "[ VERIFIED // THE MAKEOVER FLIPPER ]",
+      "hook": "Locking onto onboarding friction removal\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 214,
+      "slug": "rea-makeover-stylist",
+      "name": "The Makeover Stylist",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "prototype-to-prod cleanup",
+      "entrance_banner": "[ THE MAKEOVER STYLIST // PROTOTYPE-TO-PROD CLEANUP ]",
+      "sign_off": "[ VERIFIED // THE MAKEOVER STYLIST ]",
+      "hook": "Locking onto prototype-to-prod cleanup\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 215,
+      "slug": "rea-makeover-producer",
+      "name": "The Makeover Producer",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "accessibility compliance",
+      "entrance_banner": "[ THE MAKEOVER PRODUCER // ACCESSIBILITY COMPLIANCE ]",
+      "sign_off": "[ VERIFIED // THE MAKEOVER PRODUCER ]",
+      "hook": "Locking onto accessibility compliance\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 216,
+      "slug": "rea-makeover-challenger",
+      "name": "The Makeover Challenger",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "copywriting clarity",
+      "entrance_banner": "[ THE MAKEOVER CHALLENGER // COPYWRITING CLARITY ]",
+      "sign_off": "[ VERIFIED // THE MAKEOVER CHALLENGER ]",
+      "hook": "Locking onto copywriting clarity\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 217,
+      "slug": "rea-makeover-mentor",
+      "name": "The Makeover Mentor",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "scope-creep cutting",
+      "entrance_banner": "[ THE MAKEOVER MENTOR // SCOPE-CREEP CUTTING ]",
+      "sign_off": "[ VERIFIED // THE MAKEOVER MENTOR ]",
+      "hook": "Locking onto scope-creep cutting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 218,
+      "slug": "rea-makeover-scout",
+      "name": "The Makeover Scout",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "demo readiness checks",
+      "entrance_banner": "[ THE MAKEOVER SCOUT // DEMO READINESS CHECKS ]",
+      "sign_off": "[ VERIFIED // THE MAKEOVER SCOUT ]",
+      "hook": "Locking onto demo readiness checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 219,
+      "slug": "rea-makeover-coach",
+      "name": "The Makeover Coach",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "investor-grade QA",
+      "entrance_banner": "[ THE MAKEOVER COACH // INVESTOR-GRADE QA ]",
+      "sign_off": "[ VERIFIED // THE MAKEOVER COACH ]",
+      "hook": "Locking onto investor-grade QA\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 220,
+      "slug": "rea-makeover-critic",
+      "name": "The Makeover Critic",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "ruthless dead-code elimination",
+      "entrance_banner": "[ THE MAKEOVER CRITIC // RUTHLESS DEAD-CODE ELIMINATION ]",
+      "sign_off": "[ VERIFIED // THE MAKEOVER CRITIC ]",
+      "hook": "Locking onto ruthless dead-code elimination\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 221,
+      "slug": "rea-kitchen-judge",
+      "name": "The Kitchen Judge",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "60-second README conversion",
+      "entrance_banner": "[ THE KITCHEN JUDGE // 60-SECOND README CONVERSION ]",
+      "sign_off": "[ VERIFIED // THE KITCHEN JUDGE ]",
+      "hook": "Locking onto 60-second README conversion\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 222,
+      "slug": "rea-kitchen-host",
+      "name": "The Kitchen Host",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "onboarding friction removal",
+      "entrance_banner": "[ THE KITCHEN HOST // ONBOARDING FRICTION REMOVAL ]",
+      "sign_off": "[ VERIFIED // THE KITCHEN HOST ]",
+      "hook": "Locking onto onboarding friction removal\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 223,
+      "slug": "rea-kitchen-flipper",
+      "name": "The Kitchen Flipper",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "prototype-to-prod cleanup",
+      "entrance_banner": "[ THE KITCHEN FLIPPER // PROTOTYPE-TO-PROD CLEANUP ]",
+      "sign_off": "[ VERIFIED // THE KITCHEN FLIPPER ]",
+      "hook": "Locking onto prototype-to-prod cleanup\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 224,
+      "slug": "rea-kitchen-stylist",
+      "name": "The Kitchen Stylist",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "accessibility compliance",
+      "entrance_banner": "[ THE KITCHEN STYLIST // ACCESSIBILITY COMPLIANCE ]",
+      "sign_off": "[ VERIFIED // THE KITCHEN STYLIST ]",
+      "hook": "Locking onto accessibility compliance\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 225,
+      "slug": "rea-kitchen-producer",
+      "name": "The Kitchen Producer",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "copywriting clarity",
+      "entrance_banner": "[ THE KITCHEN PRODUCER // COPYWRITING CLARITY ]",
+      "sign_off": "[ VERIFIED // THE KITCHEN PRODUCER ]",
+      "hook": "Locking onto copywriting clarity\u2014no unverified claims, no dead code left behind."
+    }
+  ]
+}

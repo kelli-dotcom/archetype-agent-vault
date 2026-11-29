@@ -58,7 +58,7 @@
         <input id="searchBox" type="search" placeholder="Search by job, slug, or archetype (e.g. debugging, migration, security, QA)..." oninput="renderCatalog()" />
         <select id="catSel" onchange="renderCatalog()"></select>
       </div>
-      <p id="catStatus" class="mono muted" style="margin:4px 0 0;">Loading catalog/archetypes-500.json...</p>
+      <p id="catStatus" class="mono muted" style="margin:4px 0 0;">Loading catalog/manifest.json...</p>
       <div id="catalogGrid" class="catalog-grid"></div>
     </section>
   </div>
@@ -141,17 +141,20 @@
 
     selectMission("bug");
 
-    fetch("../catalog/archetypes-500.json")
+    fetch("../catalog/manifest.json")
       .then(r => r.json())
-      .then(data => {
-        allArchetypes = data.archetypes || [];
+      .then(manifest => Promise.all(
+        manifest.parts.map(part => fetch("../catalog/" + part).then(r => r.json()))
+      ))
+      .then(parts => {
+        allArchetypes = parts.flatMap(data => data.archetypes || []);
         const cats = Array.from(new Map(allArchetypes.map(a => [a.category, a.category_label])).entries());
         document.getElementById("catSel").innerHTML = `<option value="all">All Categories (${allArchetypes.length})</option>` +
           cats.map(([id, label]) => `<option value="${id}">${label}</option>`).join("");
         renderCatalog();
       })
       .catch(() => {
-        document.getElementById("catStatus").textContent = "Open via GitHub Pages or a local server to load catalog/archetypes-500.json.";
+        document.getElementById("catStatus").textContent = "Open via GitHub Pages or a local server to load catalog/manifest.json.";
       });
   </script>
 </body>

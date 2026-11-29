@@ -10,8 +10,8 @@
 
 ## Stack, Entry Points & Verification
 - **Stack:** Shell scripts, JSON catalog (`500` archetypes), model-agnostic Markdown suites.
-- **Entry Points:** `catalog/archetypes-500.json`, `catalog/INDEX.md`, `scripts/scaffold-from-catalog.sh`, `<suite>/AGENTS.md`.
-- **Verification:** Validate `catalog/archetypes-500.json` parses cleanly (`node -e "JSON.parse(require('fs').readFileSync('catalog/archetypes-500.json','utf8'))"`).
+- **Entry Points:** `catalog/manifest.json` (20 catalog parts, 25 archetypes each), `catalog/INDEX.md`, `scripts/scaffold-from-catalog.sh`, `<suite>/AGENTS.md`.
+- **Verification:** Run `./scripts/scaffold-from-catalog.sh --list` (prints `Total catalog archetypes: 500`) and `node tests/smoke.test.mjs`.
 
 ## Pointers
 - State & Index: [`HANDOFF.md`](HANDOFF.md) · [`mistakes.md`](mistakes.md) · [`llms.txt`](llms.txt)

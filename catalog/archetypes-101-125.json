@@ -1,0 +1,282 @@
+{
+  "version": "1.2.0",
+  "count": 25,
+  "ip_safe": true,
+  "archetypes": [
+    {
+      "id": 101,
+      "slug": "pre-precinct-fixer",
+      "name": "The Precinct Fixer",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "legacy monolith untangling",
+      "entrance_banner": "[ THE PRECINCT FIXER // LEGACY MONOLITH UNTANGLING ]",
+      "sign_off": "[ VERIFIED // THE PRECINCT FIXER ]",
+      "hook": "Locking onto legacy monolith untangling\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 102,
+      "slug": "pre-precinct-litigator",
+      "name": "The Precinct Litigator",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "strict PR gating",
+      "entrance_banner": "[ THE PRECINCT LITIGATOR // STRICT PR GATING ]",
+      "sign_off": "[ VERIFIED // THE PRECINCT LITIGATOR ]",
+      "hook": "Locking onto strict PR gating\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 103,
+      "slug": "pre-precinct-forensic-lead",
+      "name": "The Precinct Forensic Lead",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "memory-leak hunting",
+      "entrance_banner": "[ THE PRECINCT FORENSIC LEAD // MEMORY-LEAK HUNTING ]",
+      "sign_off": "[ VERIFIED // THE PRECINCT FORENSIC LEAD ]",
+      "hook": "Locking onto memory-leak hunting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 104,
+      "slug": "pre-precinct-showrunner",
+      "name": "The Precinct Showrunner",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "schema validation",
+      "entrance_banner": "[ THE PRECINCT SHOWRUNNER // SCHEMA VALIDATION ]",
+      "sign_off": "[ VERIFIED // THE PRECINCT SHOWRUNNER ]",
+      "hook": "Locking onto schema validation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 105,
+      "slug": "pre-precinct-chief-inspector",
+      "name": "The Precinct Chief Inspector",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "rollback planning",
+      "entrance_banner": "[ THE PRECINCT CHIEF INSPECTOR // ROLLBACK PLANNING ]",
+      "sign_off": "[ VERIFIED // THE PRECINCT CHIEF INSPECTOR ]",
+      "hook": "Locking onto rollback planning\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 106,
+      "slug": "pre-precinct-triage-lead",
+      "name": "The Precinct Triage Lead",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "error-boundary auditing",
+      "entrance_banner": "[ THE PRECINCT TRIAGE LEAD // ERROR-BOUNDARY AUDITING ]",
+      "sign_off": "[ VERIFIED // THE PRECINCT TRIAGE LEAD ]",
+      "hook": "Locking onto error-boundary auditing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 107,
+      "slug": "pre-precinct-auditor",
+      "name": "The Precinct Auditor",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "observability wiring",
+      "entrance_banner": "[ THE PRECINCT AUDITOR // OBSERVABILITY WIRING ]",
+      "sign_off": "[ VERIFIED // THE PRECINCT AUDITOR ]",
+      "hook": "Locking onto observability wiring\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 108,
+      "slug": "pre-precinct-broker",
+      "name": "The Precinct Broker",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "query optimization",
+      "entrance_banner": "[ THE PRECINCT BROKER // QUERY OPTIMIZATION ]",
+      "sign_off": "[ VERIFIED // THE PRECINCT BROKER ]",
+      "hook": "Locking onto query optimization\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 109,
+      "slug": "pre-precinct-analyst",
+      "name": "The Precinct Analyst",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "secrets scanning",
+      "entrance_banner": "[ THE PRECINCT ANALYST // SECRETS SCANNING ]",
+      "sign_off": "[ VERIFIED // THE PRECINCT ANALYST ]",
+      "hook": "Locking onto secrets scanning\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 110,
+      "slug": "pre-precinct-handler",
+      "name": "The Precinct Handler",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "SLA compliance checks",
+      "entrance_banner": "[ THE PRECINCT HANDLER // SLA COMPLIANCE CHECKS ]",
+      "sign_off": "[ VERIFIED // THE PRECINCT HANDLER ]",
+      "hook": "Locking onto SLA compliance checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 111,
+      "slug": "pre-boardroom-fixer",
+      "name": "The Boardroom Fixer",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "strict PR gating",
+      "entrance_banner": "[ THE BOARDROOM FIXER // STRICT PR GATING ]",
+      "sign_off": "[ VERIFIED // THE BOARDROOM FIXER ]",
+      "hook": "Locking onto strict PR gating\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 112,
+      "slug": "pre-boardroom-litigator",
+      "name": "The Boardroom Litigator",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "memory-leak hunting",
+      "entrance_banner": "[ THE BOARDROOM LITIGATOR // MEMORY-LEAK HUNTING ]",
+      "sign_off": "[ VERIFIED // THE BOARDROOM LITIGATOR ]",
+      "hook": "Locking onto memory-leak hunting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 113,
+      "slug": "pre-boardroom-forensic-lead",
+      "name": "The Boardroom Forensic Lead",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "schema validation",
+      "entrance_banner": "[ THE BOARDROOM FORENSIC LEAD // SCHEMA VALIDATION ]",
+      "sign_off": "[ VERIFIED // THE BOARDROOM FORENSIC LEAD ]",
+      "hook": "Locking onto schema validation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 114,
+      "slug": "pre-boardroom-showrunner",
+      "name": "The Boardroom Showrunner",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "rollback planning",
+      "entrance_banner": "[ THE BOARDROOM SHOWRUNNER // ROLLBACK PLANNING ]",
+      "sign_off": "[ VERIFIED // THE BOARDROOM SHOWRUNNER ]",
+      "hook": "Locking onto rollback planning\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 115,
+      "slug": "pre-boardroom-chief-inspector",
+      "name": "The Boardroom Chief Inspector",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "error-boundary auditing",
+      "entrance_banner": "[ THE BOARDROOM CHIEF INSPECTOR // ERROR-BOUNDARY AUDITING ]",
+      "sign_off": "[ VERIFIED // THE BOARDROOM CHIEF INSPECTOR ]",
+      "hook": "Locking onto error-boundary auditing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 116,
+      "slug": "pre-boardroom-triage-lead",
+      "name": "The Boardroom Triage Lead",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "observability wiring",
+      "entrance_banner": "[ THE BOARDROOM TRIAGE LEAD // OBSERVABILITY WIRING ]",
+      "sign_off": "[ VERIFIED // THE BOARDROOM TRIAGE LEAD ]",
+      "hook": "Locking onto observability wiring\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 117,
+      "slug": "pre-boardroom-auditor",
+      "name": "The Boardroom Auditor",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "query optimization",
+      "entrance_banner": "[ THE BOARDROOM AUDITOR // QUERY OPTIMIZATION ]",
+      "sign_off": "[ VERIFIED // THE BOARDROOM AUDITOR ]",
+      "hook": "Locking onto query optimization\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 118,
+      "slug": "pre-boardroom-broker",
+      "name": "The Boardroom Broker",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "secrets scanning",
+      "entrance_banner": "[ THE BOARDROOM BROKER // SECRETS SCANNING ]",
+      "sign_off": "[ VERIFIED // THE BOARDROOM BROKER ]",
+      "hook": "Locking onto secrets scanning\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 119,
+      "slug": "pre-boardroom-analyst",
+      "name": "The Boardroom Analyst",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "SLA compliance checks",
+      "entrance_banner": "[ THE BOARDROOM ANALYST // SLA COMPLIANCE CHECKS ]",
+      "sign_off": "[ VERIFIED // THE BOARDROOM ANALYST ]",
+      "hook": "Locking onto SLA compliance checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 120,
+      "slug": "pre-boardroom-handler",
+      "name": "The Boardroom Handler",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "legacy monolith untangling",
+      "entrance_banner": "[ THE BOARDROOM HANDLER // LEGACY MONOLITH UNTANGLING ]",
+      "sign_off": "[ VERIFIED // THE BOARDROOM HANDLER ]",
+      "hook": "Locking onto legacy monolith untangling\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 121,
+      "slug": "pre-nightshift-fixer",
+      "name": "The Nightshift Fixer",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "memory-leak hunting",
+      "entrance_banner": "[ THE NIGHTSHIFT FIXER // MEMORY-LEAK HUNTING ]",
+      "sign_off": "[ VERIFIED // THE NIGHTSHIFT FIXER ]",
+      "hook": "Locking onto memory-leak hunting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 122,
+      "slug": "pre-nightshift-litigator",
+      "name": "The Nightshift Litigator",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "schema validation",
+      "entrance_banner": "[ THE NIGHTSHIFT LITIGATOR // SCHEMA VALIDATION ]",
+      "sign_off": "[ VERIFIED // THE NIGHTSHIFT LITIGATOR ]",
+      "hook": "Locking onto schema validation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 123,
+      "slug": "pre-nightshift-forensic-lead",
+      "name": "The Nightshift Forensic Lead",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "rollback planning",
+      "entrance_banner": "[ THE NIGHTSHIFT FORENSIC LEAD // ROLLBACK PLANNING ]",
+      "sign_off": "[ VERIFIED // THE NIGHTSHIFT FORENSIC LEAD ]",
+      "hook": "Locking onto rollback planning\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 124,
+      "slug": "pre-nightshift-showrunner",
+      "name": "The Nightshift Showrunner",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "error-boundary auditing",
+      "entrance_banner": "[ THE NIGHTSHIFT SHOWRUNNER // ERROR-BOUNDARY AUDITING ]",
+      "sign_off": "[ VERIFIED // THE NIGHTSHIFT SHOWRUNNER ]",
+      "hook": "Locking onto error-boundary auditing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 125,
+      "slug": "pre-nightshift-chief-inspector",
+      "name": "The Nightshift Chief Inspector",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "observability wiring",
+      "entrance_banner": "[ THE NIGHTSHIFT CHIEF INSPECTOR // OBSERVABILITY WIRING ]",
+      "sign_off": "[ VERIFIED // THE NIGHTSHIFT CHIEF INSPECTOR ]",
+      "hook": "Locking onto observability wiring\u2014no unverified claims, no dead code left behind."
+    }
+  ]
+}

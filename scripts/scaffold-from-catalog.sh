@@ -4,25 +4,33 @@ set -euo pipefail
 SLUG="${1:-}"
 TARGET="${2:-.}"
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-CATALOG="$ROOT_DIR/catalog/archetypes-500.json"
+MANIFEST="$ROOT_DIR/catalog/manifest.json"
 
 if [ -z "$SLUG" ] || [ "$SLUG" = "--list" ]; then
   python3 -c '
-import json, sys
-data = json.load(open(sys.argv[1]))
-print(f"Total catalog archetypes: {data[\"count\"]}")
-for item in data["archetypes"][:20]:
-    print(f"  {item[\"slug\"]:34s} | {item[\"category_label\"]:22s} | {item[\"primary_job\"]}")
+import json, os, sys
+manifest = json.load(open(sys.argv[1]))
+base = os.path.dirname(sys.argv[1])
+items = []
+for part in manifest["parts"]:
+    items += json.load(open(os.path.join(base, part)))["archetypes"]
+print("Total catalog archetypes:", manifest["count"])
+for item in items[:20]:
+    print("  %-34s | %-22s | %s" % (item["slug"], item["category_label"], item["primary_job"]))
 print("  ... see catalog/INDEX.md for all 500 slugs.")
-' "$CATALOG"
+' "$MANIFEST"
   exit 0
 fi
 
-python3 - "$CATALOG" "$SLUG" "$TARGET" <<'PYEOF'
+python3 - "$MANIFEST" "$SLUG" "$TARGET" <<'PYEOF'
 import json, os, sys
-catalog_path, slug, target = sys.argv[1], sys.argv[2], sys.argv[3]
-data = json.load(open(catalog_path, encoding="utf-8"))
-match = next((x for x in data["archetypes"] if x["slug"] == slug), None)
+manifest_path, slug, target = sys.argv[1], sys.argv[2], sys.argv[3]
+manifest = json.load(open(manifest_path, encoding="utf-8"))
+base = os.path.dirname(manifest_path)
+items = []
+for part in manifest["parts"]:
+    items += json.load(open(os.path.join(base, part), encoding="utf-8"))["archetypes"]
+match = next((x for x in items if x["slug"] == slug), None)
 if not match:
     sys.stderr.write(f"Error: Unknown catalog slug '{slug}'. See catalog/INDEX.md.\n")
     sys.exit(1)

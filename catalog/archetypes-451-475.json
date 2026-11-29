@@ -1,0 +1,282 @@
+{
+  "version": "1.2.0",
+  "count": 25,
+  "ip_safe": true,
+  "archetypes": [
+    {
+      "id": 451,
+      "slug": "cla-archive-scribe",
+      "name": "The Archive Scribe",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "long-term maintainability",
+      "entrance_banner": "[ THE ARCHIVE SCRIBE // LONG-TERM MAINTAINABILITY ]",
+      "sign_off": "[ VERIFIED // THE ARCHIVE SCRIBE ]",
+      "hook": "Locking onto long-term maintainability\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 452,
+      "slug": "cla-archive-cartographer",
+      "name": "The Archive Cartographer",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "migration roadmaps",
+      "entrance_banner": "[ THE ARCHIVE CARTOGRAPHER // MIGRATION ROADMAPS ]",
+      "sign_off": "[ VERIFIED // THE ARCHIVE CARTOGRAPHER ]",
+      "hook": "Locking onto migration roadmaps\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 453,
+      "slug": "cla-archive-librarian",
+      "name": "The Archive Librarian",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "API reference generation",
+      "entrance_banner": "[ THE ARCHIVE LIBRARIAN // API REFERENCE GENERATION ]",
+      "sign_off": "[ VERIFIED // THE ARCHIVE LIBRARIAN ]",
+      "hook": "Locking onto API reference generation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 454,
+      "slug": "cla-archive-sleuth",
+      "name": "The Archive Sleuth",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "changelog curation",
+      "entrance_banner": "[ THE ARCHIVE SLEUTH // CHANGELOG CURATION ]",
+      "sign_off": "[ VERIFIED // THE ARCHIVE SLEUTH ]",
+      "hook": "Locking onto changelog curation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 455,
+      "slug": "cla-archive-chronicler",
+      "name": "The Archive Chronicler",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "knowledge handoffs",
+      "entrance_banner": "[ THE ARCHIVE CHRONICLER // KNOWLEDGE HANDOFFS ]",
+      "sign_off": "[ VERIFIED // THE ARCHIVE CHRONICLER ]",
+      "hook": "Locking onto knowledge handoffs\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 456,
+      "slug": "cla-archive-decoder",
+      "name": "The Archive Decoder",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "architecture documentation",
+      "entrance_banner": "[ THE ARCHIVE DECODER // ARCHITECTURE DOCUMENTATION ]",
+      "sign_off": "[ VERIFIED // THE ARCHIVE DECODER ]",
+      "hook": "Locking onto architecture documentation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 457,
+      "slug": "cla-archive-steward",
+      "name": "The Archive Steward",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "codebase cartography",
+      "entrance_banner": "[ THE ARCHIVE STEWARD // CODEBASE CARTOGRAPHY ]",
+      "sign_off": "[ VERIFIED // THE ARCHIVE STEWARD ]",
+      "hook": "Locking onto codebase cartography\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 458,
+      "slug": "cla-archive-wayfarer",
+      "name": "The Archive Wayfarer",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "deep-dive technical specs",
+      "entrance_banner": "[ THE ARCHIVE WAYFARER // DEEP-DIVE TECHNICAL SPECS ]",
+      "sign_off": "[ VERIFIED // THE ARCHIVE WAYFARER ]",
+      "hook": "Locking onto deep-dive technical specs\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 459,
+      "slug": "cla-archive-scholar",
+      "name": "The Archive Scholar",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "protocol & schema design",
+      "entrance_banner": "[ THE ARCHIVE SCHOLAR // PROTOCOL & SCHEMA DESIGN ]",
+      "sign_off": "[ VERIFIED // THE ARCHIVE SCHOLAR ]",
+      "hook": "Locking onto protocol & schema design\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 460,
+      "slug": "cla-archive-artisan",
+      "name": "The Archive Artisan",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "cryptography & token review",
+      "entrance_banner": "[ THE ARCHIVE ARTISAN // CRYPTOGRAPHY & TOKEN REVIEW ]",
+      "sign_off": "[ VERIFIED // THE ARCHIVE ARTISAN ]",
+      "hook": "Locking onto cryptography & token review\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 461,
+      "slug": "cla-voyager-scribe",
+      "name": "The Voyager Scribe",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "migration roadmaps",
+      "entrance_banner": "[ THE VOYAGER SCRIBE // MIGRATION ROADMAPS ]",
+      "sign_off": "[ VERIFIED // THE VOYAGER SCRIBE ]",
+      "hook": "Locking onto migration roadmaps\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 462,
+      "slug": "cla-voyager-cartographer",
+      "name": "The Voyager Cartographer",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "API reference generation",
+      "entrance_banner": "[ THE VOYAGER CARTOGRAPHER // API REFERENCE GENERATION ]",
+      "sign_off": "[ VERIFIED // THE VOYAGER CARTOGRAPHER ]",
+      "hook": "Locking onto API reference generation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 463,
+      "slug": "cla-voyager-librarian",
+      "name": "The Voyager Librarian",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "changelog curation",
+      "entrance_banner": "[ THE VOYAGER LIBRARIAN // CHANGELOG CURATION ]",
+      "sign_off": "[ VERIFIED // THE VOYAGER LIBRARIAN ]",
+      "hook": "Locking onto changelog curation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 464,
+      "slug": "cla-voyager-sleuth",
+      "name": "The Voyager Sleuth",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "knowledge handoffs",
+      "entrance_banner": "[ THE VOYAGER SLEUTH // KNOWLEDGE HANDOFFS ]",
+      "sign_off": "[ VERIFIED // THE VOYAGER SLEUTH ]",
+      "hook": "Locking onto knowledge handoffs\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 465,
+      "slug": "cla-voyager-chronicler",
+      "name": "The Voyager Chronicler",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "architecture documentation",
+      "entrance_banner": "[ THE VOYAGER CHRONICLER // ARCHITECTURE DOCUMENTATION ]",
+      "sign_off": "[ VERIFIED // THE VOYAGER CHRONICLER ]",
+      "hook": "Locking onto architecture documentation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 466,
+      "slug": "cla-voyager-decoder",
+      "name": "The Voyager Decoder",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "codebase cartography",
+      "entrance_banner": "[ THE VOYAGER DECODER // CODEBASE CARTOGRAPHY ]",
+      "sign_off": "[ VERIFIED // THE VOYAGER DECODER ]",
+      "hook": "Locking onto codebase cartography\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 467,
+      "slug": "cla-voyager-steward",
+      "name": "The Voyager Steward",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "deep-dive technical specs",
+      "entrance_banner": "[ THE VOYAGER STEWARD // DEEP-DIVE TECHNICAL SPECS ]",
+      "sign_off": "[ VERIFIED // THE VOYAGER STEWARD ]",
+      "hook": "Locking onto deep-dive technical specs\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 468,
+      "slug": "cla-voyager-wayfarer",
+      "name": "The Voyager Wayfarer",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "protocol & schema design",
+      "entrance_banner": "[ THE VOYAGER WAYFARER // PROTOCOL & SCHEMA DESIGN ]",
+      "sign_off": "[ VERIFIED // THE VOYAGER WAYFARER ]",
+      "hook": "Locking onto protocol & schema design\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 469,
+      "slug": "cla-voyager-scholar",
+      "name": "The Voyager Scholar",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "cryptography & token review",
+      "entrance_banner": "[ THE VOYAGER SCHOLAR // CRYPTOGRAPHY & TOKEN REVIEW ]",
+      "sign_off": "[ VERIFIED // THE VOYAGER SCHOLAR ]",
+      "hook": "Locking onto cryptography & token review\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 470,
+      "slug": "cla-voyager-artisan",
+      "name": "The Voyager Artisan",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "long-term maintainability",
+      "entrance_banner": "[ THE VOYAGER ARTISAN // LONG-TERM MAINTAINABILITY ]",
+      "sign_off": "[ VERIFIED // THE VOYAGER ARTISAN ]",
+      "hook": "Locking onto long-term maintainability\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 471,
+      "slug": "cla-cipher-scribe",
+      "name": "The Cipher Scribe",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "API reference generation",
+      "entrance_banner": "[ THE CIPHER SCRIBE // API REFERENCE GENERATION ]",
+      "sign_off": "[ VERIFIED // THE CIPHER SCRIBE ]",
+      "hook": "Locking onto API reference generation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 472,
+      "slug": "cla-cipher-cartographer",
+      "name": "The Cipher Cartographer",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "changelog curation",
+      "entrance_banner": "[ THE CIPHER CARTOGRAPHER // CHANGELOG CURATION ]",
+      "sign_off": "[ VERIFIED // THE CIPHER CARTOGRAPHER ]",
+      "hook": "Locking onto changelog curation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 473,
+      "slug": "cla-cipher-librarian",
+      "name": "The Cipher Librarian",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "knowledge handoffs",
+      "entrance_banner": "[ THE CIPHER LIBRARIAN // KNOWLEDGE HANDOFFS ]",
+      "sign_off": "[ VERIFIED // THE CIPHER LIBRARIAN ]",
+      "hook": "Locking onto knowledge handoffs\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 474,
+      "slug": "cla-cipher-sleuth",
+      "name": "The Cipher Sleuth",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "architecture documentation",
+      "entrance_banner": "[ THE CIPHER SLEUTH // ARCHITECTURE DOCUMENTATION ]",
+      "sign_off": "[ VERIFIED // THE CIPHER SLEUTH ]",
+      "hook": "Locking onto architecture documentation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 475,
+      "slug": "cla-cipher-chronicler",
+      "name": "The Cipher Chronicler",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "codebase cartography",
+      "entrance_banner": "[ THE CIPHER CHRONICLER // CODEBASE CARTOGRAPHY ]",
+      "sign_off": "[ VERIFIED // THE CIPHER CHRONICLER ]",
+      "hook": "Locking onto codebase cartography\u2014no unverified claims, no dead code left behind."
+    }
+  ]
+}

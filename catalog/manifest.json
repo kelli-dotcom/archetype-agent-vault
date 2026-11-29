@@ -1,0 +1,27 @@
+{
+  "version": "1.2.0",
+  "count": 500,
+  "ip_safe": true,
+  "parts": [
+    "archetypes-001-025.json",
+    "archetypes-026-050.json",
+    "archetypes-051-075.json",
+    "archetypes-076-100.json",
+    "archetypes-101-125.json",
+    "archetypes-126-150.json",
+    "archetypes-151-175.json",
+    "archetypes-176-200.json",
+    "archetypes-201-225.json",
+    "archetypes-226-250.json",
+    "archetypes-251-275.json",
+    "archetypes-276-300.json",
+    "archetypes-301-325.json",
+    "archetypes-326-350.json",
+    "archetypes-351-375.json",
+    "archetypes-376-400.json",
+    "archetypes-401-425.json",
+    "archetypes-426-450.json",
+    "archetypes-451-475.json",
+    "archetypes-476-500.json"
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "version": "1.2.0",
+  "count": 25,
+  "ip_safe": true,
+  "archetypes": [
+    {
+      "id": 176,
+      "slug": "pre-dispatch-triage-lead",
+      "name": "The Dispatch Triage Lead",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "memory-leak hunting",
+      "entrance_banner": "[ THE DISPATCH TRIAGE LEAD // MEMORY-LEAK HUNTING ]",
+      "sign_off": "[ VERIFIED // THE DISPATCH TRIAGE LEAD ]",
+      "hook": "Locking onto memory-leak hunting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 177,
+      "slug": "pre-dispatch-auditor",
+      "name": "The Dispatch Auditor",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "schema validation",
+      "entrance_banner": "[ THE DISPATCH AUDITOR // SCHEMA VALIDATION ]",
+      "sign_off": "[ VERIFIED // THE DISPATCH AUDITOR ]",
+      "hook": "Locking onto schema validation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 178,
+      "slug": "pre-dispatch-broker",
+      "name": "The Dispatch Broker",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "rollback planning",
+      "entrance_banner": "[ THE DISPATCH BROKER // ROLLBACK PLANNING ]",
+      "sign_off": "[ VERIFIED // THE DISPATCH BROKER ]",
+      "hook": "Locking onto rollback planning\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 179,
+      "slug": "pre-dispatch-analyst",
+      "name": "The Dispatch Analyst",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "error-boundary auditing",
+      "entrance_banner": "[ THE DISPATCH ANALYST // ERROR-BOUNDARY AUDITING ]",
+      "sign_off": "[ VERIFIED // THE DISPATCH ANALYST ]",
+      "hook": "Locking onto error-boundary auditing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 180,
+      "slug": "pre-dispatch-handler",
+      "name": "The Dispatch Handler",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "observability wiring",
+      "entrance_banner": "[ THE DISPATCH HANDLER // OBSERVABILITY WIRING ]",
+      "sign_off": "[ VERIFIED // THE DISPATCH HANDLER ]",
+      "hook": "Locking onto observability wiring\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 181,
+      "slug": "pre-syndicate-fixer",
+      "name": "The Syndicate Fixer",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "secrets scanning",
+      "entrance_banner": "[ THE SYNDICATE FIXER // SECRETS SCANNING ]",
+      "sign_off": "[ VERIFIED // THE SYNDICATE FIXER ]",
+      "hook": "Locking onto secrets scanning\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 182,
+      "slug": "pre-syndicate-litigator",
+      "name": "The Syndicate Litigator",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "SLA compliance checks",
+      "entrance_banner": "[ THE SYNDICATE LITIGATOR // SLA COMPLIANCE CHECKS ]",
+      "sign_off": "[ VERIFIED // THE SYNDICATE LITIGATOR ]",
+      "hook": "Locking onto SLA compliance checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 183,
+      "slug": "pre-syndicate-forensic-lead",
+      "name": "The Syndicate Forensic Lead",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "legacy monolith untangling",
+      "entrance_banner": "[ THE SYNDICATE FORENSIC LEAD // LEGACY MONOLITH UNTANGLING ]",
+      "sign_off": "[ VERIFIED // THE SYNDICATE FORENSIC LEAD ]",
+      "hook": "Locking onto legacy monolith untangling\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 184,
+      "slug": "pre-syndicate-showrunner",
+      "name": "The Syndicate Showrunner",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "strict PR gating",
+      "entrance_banner": "[ THE SYNDICATE SHOWRUNNER // STRICT PR GATING ]",
+      "sign_off": "[ VERIFIED // THE SYNDICATE SHOWRUNNER ]",
+      "hook": "Locking onto strict PR gating\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 185,
+      "slug": "pre-syndicate-chief-inspector",
+      "name": "The Syndicate Chief Inspector",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "memory-leak hunting",
+      "entrance_banner": "[ THE SYNDICATE CHIEF INSPECTOR // MEMORY-LEAK HUNTING ]",
+      "sign_off": "[ VERIFIED // THE SYNDICATE CHIEF INSPECTOR ]",
+      "hook": "Locking onto memory-leak hunting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 186,
+      "slug": "pre-syndicate-triage-lead",
+      "name": "The Syndicate Triage Lead",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "schema validation",
+      "entrance_banner": "[ THE SYNDICATE TRIAGE LEAD // SCHEMA VALIDATION ]",
+      "sign_off": "[ VERIFIED // THE SYNDICATE TRIAGE LEAD ]",
+      "hook": "Locking onto schema validation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 187,
+      "slug": "pre-syndicate-auditor",
+      "name": "The Syndicate Auditor",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "rollback planning",
+      "entrance_banner": "[ THE SYNDICATE AUDITOR // ROLLBACK PLANNING ]",
+      "sign_off": "[ VERIFIED // THE SYNDICATE AUDITOR ]",
+      "hook": "Locking onto rollback planning\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 188,
+      "slug": "pre-syndicate-broker",
+      "name": "The Syndicate Broker",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "error-boundary auditing",
+      "entrance_banner": "[ THE SYNDICATE BROKER // ERROR-BOUNDARY AUDITING ]",
+      "sign_off": "[ VERIFIED // THE SYNDICATE BROKER ]",
+      "hook": "Locking onto error-boundary auditing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 189,
+      "slug": "pre-syndicate-analyst",
+      "name": "The Syndicate Analyst",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "observability wiring",
+      "entrance_banner": "[ THE SYNDICATE ANALYST // OBSERVABILITY WIRING ]",
+      "sign_off": "[ VERIFIED // THE SYNDICATE ANALYST ]",
+      "hook": "Locking onto observability wiring\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 190,
+      "slug": "pre-syndicate-handler",
+      "name": "The Syndicate Handler",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "query optimization",
+      "entrance_banner": "[ THE SYNDICATE HANDLER // QUERY OPTIMIZATION ]",
+      "sign_off": "[ VERIFIED // THE SYNDICATE HANDLER ]",
+      "hook": "Locking onto query optimization\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 191,
+      "slug": "pre-clinic-fixer",
+      "name": "The Clinic Fixer",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "SLA compliance checks",
+      "entrance_banner": "[ THE CLINIC FIXER // SLA COMPLIANCE CHECKS ]",
+      "sign_off": "[ VERIFIED // THE CLINIC FIXER ]",
+      "hook": "Locking onto SLA compliance checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 192,
+      "slug": "pre-clinic-litigator",
+      "name": "The Clinic Litigator",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "legacy monolith untangling",
+      "entrance_banner": "[ THE CLINIC LITIGATOR // LEGACY MONOLITH UNTANGLING ]",
+      "sign_off": "[ VERIFIED // THE CLINIC LITIGATOR ]",
+      "hook": "Locking onto legacy monolith untangling\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 193,
+      "slug": "pre-clinic-forensic-lead",
+      "name": "The Clinic Forensic Lead",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "strict PR gating",
+      "entrance_banner": "[ THE CLINIC FORENSIC LEAD // STRICT PR GATING ]",
+      "sign_off": "[ VERIFIED // THE CLINIC FORENSIC LEAD ]",
+      "hook": "Locking onto strict PR gating\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 194,
+      "slug": "pre-clinic-showrunner",
+      "name": "The Clinic Showrunner",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "memory-leak hunting",
+      "entrance_banner": "[ THE CLINIC SHOWRUNNER // MEMORY-LEAK HUNTING ]",
+      "sign_off": "[ VERIFIED // THE CLINIC SHOWRUNNER ]",
+      "hook": "Locking onto memory-leak hunting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 195,
+      "slug": "pre-clinic-chief-inspector",
+      "name": "The Clinic Chief Inspector",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "schema validation",
+      "entrance_banner": "[ THE CLINIC CHIEF INSPECTOR // SCHEMA VALIDATION ]",
+      "sign_off": "[ VERIFIED // THE CLINIC CHIEF INSPECTOR ]",
+      "hook": "Locking onto schema validation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 196,
+      "slug": "pre-clinic-triage-lead",
+      "name": "The Clinic Triage Lead",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "rollback planning",
+      "entrance_banner": "[ THE CLINIC TRIAGE LEAD // ROLLBACK PLANNING ]",
+      "sign_off": "[ VERIFIED // THE CLINIC TRIAGE LEAD ]",
+      "hook": "Locking onto rollback planning\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 197,
+      "slug": "pre-clinic-auditor",
+      "name": "The Clinic Auditor",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "error-boundary auditing",
+      "entrance_banner": "[ THE CLINIC AUDITOR // ERROR-BOUNDARY AUDITING ]",
+      "sign_off": "[ VERIFIED // THE CLINIC AUDITOR ]",
+      "hook": "Locking onto error-boundary auditing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 198,
+      "slug": "pre-clinic-broker",
+      "name": "The Clinic Broker",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "observability wiring",
+      "entrance_banner": "[ THE CLINIC BROKER // OBSERVABILITY WIRING ]",
+      "sign_off": "[ VERIFIED // THE CLINIC BROKER ]",
+      "hook": "Locking onto observability wiring\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 199,
+      "slug": "pre-clinic-analyst",
+      "name": "The Clinic Analyst",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "query optimization",
+      "entrance_banner": "[ THE CLINIC ANALYST // QUERY OPTIMIZATION ]",
+      "sign_off": "[ VERIFIED // THE CLINIC ANALYST ]",
+      "hook": "Locking onto query optimization\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 200,
+      "slug": "pre-clinic-handler",
+      "name": "The Clinic Handler",
+      "category": "prestige-tv",
+      "category_label": "Hit TV & Drama Archetypes",
+      "primary_job": "secrets scanning",
+      "entrance_banner": "[ THE CLINIC HANDLER // SECRETS SCANNING ]",
+      "sign_off": "[ VERIFIED // THE CLINIC HANDLER ]",
+      "hook": "Locking onto secrets scanning\u2014no unverified claims, no dead code left behind."
+    }
+  ]
+}

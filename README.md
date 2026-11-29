@@ -10,7 +10,7 @@ Come in. Everything here has its place, and nothing is missing.
 
 - `detroit-outsider/`, `chemistry-perfectionist/`, `bayou-nightshift/`, `golden-road-guide/`, `laid-back-simplifier/`, `redacted-veteran/`, `zero-mercy-gatekeeper/` — the 7 full-cast suites
 - `booby-trap-defender/`, `paranoia-pack/`, `trojan-janitor/`, `waste-management/` — 4 extra packs
-- `catalog/` — 500-archetype catalog to scaffold from
+- `catalog/` — 500-archetype catalog to scaffold from, split into 20 small files so each one stays light (`manifest.json` lists the parts, `INDEX.md` lists all 500)
 - `casting-director/` — the skill that casts a suite for a job
 - [Live Casting Director & 500-Archetype Explorer](https://kelli-dotcom.github.io/archetype-agent-vault/preview/) (`preview/index.html`) — cast a 3-agent squad and search all 500 archetypes live
 

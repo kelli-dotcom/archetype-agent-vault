@@ -1,0 +1,282 @@
+{
+  "version": "1.2.0",
+  "count": 25,
+  "ip_safe": true,
+  "archetypes": [
+    {
+      "id": 376,
+      "slug": "gam-lifeline-panelist",
+      "name": "The Lifeline Panelist",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "edge-case fuzzing",
+      "entrance_banner": "[ THE LIFELINE PANELIST // EDGE-CASE FUZZING ]",
+      "sign_off": "[ VERIFIED // THE LIFELINE PANELIST ]",
+      "hook": "Locking onto edge-case fuzzing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 377,
+      "slug": "gam-lifeline-riddler",
+      "name": "The Lifeline Riddler",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "timeout enforcement",
+      "entrance_banner": "[ THE LIFELINE RIDDLER // TIMEOUT ENFORCEMENT ]",
+      "sign_off": "[ VERIFIED // THE LIFELINE RIDDLER ]",
+      "hook": "Locking onto timeout enforcement\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 378,
+      "slug": "gam-lifeline-banker",
+      "name": "The Lifeline Banker",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "regression quiz suites",
+      "entrance_banner": "[ THE LIFELINE BANKER // REGRESSION QUIZ SUITES ]",
+      "sign_off": "[ VERIFIED // THE LIFELINE BANKER ]",
+      "hook": "Locking onto regression quiz suites\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 379,
+      "slug": "gam-lifeline-challenger",
+      "name": "The Lifeline Challenger",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "config diffing",
+      "entrance_banner": "[ THE LIFELINE CHALLENGER // CONFIG DIFFING ]",
+      "sign_off": "[ VERIFIED // THE LIFELINE CHALLENGER ]",
+      "hook": "Locking onto config diffing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 380,
+      "slug": "gam-lifeline-announcer",
+      "name": "The Lifeline Announcer",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "latency budgeting",
+      "entrance_banner": "[ THE LIFELINE ANNOUNCER // LATENCY BUDGETING ]",
+      "sign_off": "[ VERIFIED // THE LIFELINE ANNOUNCER ]",
+      "hook": "Locking onto latency budgeting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 381,
+      "slug": "gam-double-quizmaster",
+      "name": "The Double Quizmaster",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "sanity-check checklists",
+      "entrance_banner": "[ THE DOUBLE QUIZMASTER // SANITY-CHECK CHECKLISTS ]",
+      "sign_off": "[ VERIFIED // THE DOUBLE QUIZMASTER ]",
+      "hook": "Locking onto sanity-check checklists\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 382,
+      "slug": "gam-double-timer",
+      "name": "The Double Timer",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "release-day countdowns",
+      "entrance_banner": "[ THE DOUBLE TIMER // RELEASE-DAY COUNTDOWNS ]",
+      "sign_off": "[ VERIFIED // THE DOUBLE TIMER ]",
+      "hook": "Locking onto release-day countdowns\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 383,
+      "slug": "gam-double-scorekeeper",
+      "name": "The Double Scorekeeper",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "rapid smoke testing",
+      "entrance_banner": "[ THE DOUBLE SCOREKEEPER // RAPID SMOKE TESTING ]",
+      "sign_off": "[ VERIFIED // THE DOUBLE SCOREKEEPER ]",
+      "hook": "Locking onto rapid smoke testing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 384,
+      "slug": "gam-double-fact-checker",
+      "name": "The Double Fact-Checker",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "strict binary pass/fail gates",
+      "entrance_banner": "[ THE DOUBLE FACT-CHECKER // STRICT BINARY PASS/FAIL GATES ]",
+      "sign_off": "[ VERIFIED // THE DOUBLE FACT-CHECKER ]",
+      "hook": "Locking onto strict binary pass/fail gates\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 385,
+      "slug": "gam-double-contestant",
+      "name": "The Double Contestant",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "edge-case fuzzing",
+      "entrance_banner": "[ THE DOUBLE CONTESTANT // EDGE-CASE FUZZING ]",
+      "sign_off": "[ VERIFIED // THE DOUBLE CONTESTANT ]",
+      "hook": "Locking onto edge-case fuzzing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 386,
+      "slug": "gam-double-panelist",
+      "name": "The Double Panelist",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "timeout enforcement",
+      "entrance_banner": "[ THE DOUBLE PANELIST // TIMEOUT ENFORCEMENT ]",
+      "sign_off": "[ VERIFIED // THE DOUBLE PANELIST ]",
+      "hook": "Locking onto timeout enforcement\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 387,
+      "slug": "gam-double-riddler",
+      "name": "The Double Riddler",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "regression quiz suites",
+      "entrance_banner": "[ THE DOUBLE RIDDLER // REGRESSION QUIZ SUITES ]",
+      "sign_off": "[ VERIFIED // THE DOUBLE RIDDLER ]",
+      "hook": "Locking onto regression quiz suites\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 388,
+      "slug": "gam-double-banker",
+      "name": "The Double Banker",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "config diffing",
+      "entrance_banner": "[ THE DOUBLE BANKER // CONFIG DIFFING ]",
+      "sign_off": "[ VERIFIED // THE DOUBLE BANKER ]",
+      "hook": "Locking onto config diffing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 389,
+      "slug": "gam-double-challenger",
+      "name": "The Double Challenger",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "latency budgeting",
+      "entrance_banner": "[ THE DOUBLE CHALLENGER // LATENCY BUDGETING ]",
+      "sign_off": "[ VERIFIED // THE DOUBLE CHALLENGER ]",
+      "hook": "Locking onto latency budgeting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 390,
+      "slug": "gam-double-announcer",
+      "name": "The Double Announcer",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "coverage scoring",
+      "entrance_banner": "[ THE DOUBLE ANNOUNCER // COVERAGE SCORING ]",
+      "sign_off": "[ VERIFIED // THE DOUBLE ANNOUNCER ]",
+      "hook": "Locking onto coverage scoring\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 391,
+      "slug": "gam-final-quizmaster",
+      "name": "The Final Quizmaster",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "release-day countdowns",
+      "entrance_banner": "[ THE FINAL QUIZMASTER // RELEASE-DAY COUNTDOWNS ]",
+      "sign_off": "[ VERIFIED // THE FINAL QUIZMASTER ]",
+      "hook": "Locking onto release-day countdowns\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 392,
+      "slug": "gam-final-timer",
+      "name": "The Final Timer",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "rapid smoke testing",
+      "entrance_banner": "[ THE FINAL TIMER // RAPID SMOKE TESTING ]",
+      "sign_off": "[ VERIFIED // THE FINAL TIMER ]",
+      "hook": "Locking onto rapid smoke testing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 393,
+      "slug": "gam-final-scorekeeper",
+      "name": "The Final Scorekeeper",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "strict binary pass/fail gates",
+      "entrance_banner": "[ THE FINAL SCOREKEEPER // STRICT BINARY PASS/FAIL GATES ]",
+      "sign_off": "[ VERIFIED // THE FINAL SCOREKEEPER ]",
+      "hook": "Locking onto strict binary pass/fail gates\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 394,
+      "slug": "gam-final-fact-checker",
+      "name": "The Final Fact-Checker",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "edge-case fuzzing",
+      "entrance_banner": "[ THE FINAL FACT-CHECKER // EDGE-CASE FUZZING ]",
+      "sign_off": "[ VERIFIED // THE FINAL FACT-CHECKER ]",
+      "hook": "Locking onto edge-case fuzzing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 395,
+      "slug": "gam-final-contestant",
+      "name": "The Final Contestant",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "timeout enforcement",
+      "entrance_banner": "[ THE FINAL CONTESTANT // TIMEOUT ENFORCEMENT ]",
+      "sign_off": "[ VERIFIED // THE FINAL CONTESTANT ]",
+      "hook": "Locking onto timeout enforcement\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 396,
+      "slug": "gam-final-panelist",
+      "name": "The Final Panelist",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "regression quiz suites",
+      "entrance_banner": "[ THE FINAL PANELIST // REGRESSION QUIZ SUITES ]",
+      "sign_off": "[ VERIFIED // THE FINAL PANELIST ]",
+      "hook": "Locking onto regression quiz suites\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 397,
+      "slug": "gam-final-riddler",
+      "name": "The Final Riddler",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "config diffing",
+      "entrance_banner": "[ THE FINAL RIDDLER // CONFIG DIFFING ]",
+      "sign_off": "[ VERIFIED // THE FINAL RIDDLER ]",
+      "hook": "Locking onto config diffing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 398,
+      "slug": "gam-final-banker",
+      "name": "The Final Banker",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "latency budgeting",
+      "entrance_banner": "[ THE FINAL BANKER // LATENCY BUDGETING ]",
+      "sign_off": "[ VERIFIED // THE FINAL BANKER ]",
+      "hook": "Locking onto latency budgeting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 399,
+      "slug": "gam-final-challenger",
+      "name": "The Final Challenger",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "coverage scoring",
+      "entrance_banner": "[ THE FINAL CHALLENGER // COVERAGE SCORING ]",
+      "sign_off": "[ VERIFIED // THE FINAL CHALLENGER ]",
+      "hook": "Locking onto coverage scoring\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 400,
+      "slug": "gam-final-announcer",
+      "name": "The Final Announcer",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "sanity-check checklists",
+      "entrance_banner": "[ THE FINAL ANNOUNCER // SANITY-CHECK CHECKLISTS ]",
+      "sign_off": "[ VERIFIED // THE FINAL ANNOUNCER ]",
+      "hook": "Locking onto sanity-check checklists\u2014no unverified claims, no dead code left behind."
+    }
+  ]
+}

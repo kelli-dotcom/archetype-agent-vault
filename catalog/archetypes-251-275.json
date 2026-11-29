@@ -1,0 +1,282 @@
+{
+  "version": "1.2.0",
+  "count": 25,
+  "ip_safe": true,
+  "archetypes": [
+    {
+      "id": 251,
+      "slug": "rea-confessional-judge",
+      "name": "The Confessional Judge",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "accessibility compliance",
+      "entrance_banner": "[ THE CONFESSIONAL JUDGE // ACCESSIBILITY COMPLIANCE ]",
+      "sign_off": "[ VERIFIED // THE CONFESSIONAL JUDGE ]",
+      "hook": "Locking onto accessibility compliance\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 252,
+      "slug": "rea-confessional-host",
+      "name": "The Confessional Host",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "copywriting clarity",
+      "entrance_banner": "[ THE CONFESSIONAL HOST // COPYWRITING CLARITY ]",
+      "sign_off": "[ VERIFIED // THE CONFESSIONAL HOST ]",
+      "hook": "Locking onto copywriting clarity\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 253,
+      "slug": "rea-confessional-flipper",
+      "name": "The Confessional Flipper",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "scope-creep cutting",
+      "entrance_banner": "[ THE CONFESSIONAL FLIPPER // SCOPE-CREEP CUTTING ]",
+      "sign_off": "[ VERIFIED // THE CONFESSIONAL FLIPPER ]",
+      "hook": "Locking onto scope-creep cutting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 254,
+      "slug": "rea-confessional-stylist",
+      "name": "The Confessional Stylist",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "demo readiness checks",
+      "entrance_banner": "[ THE CONFESSIONAL STYLIST // DEMO READINESS CHECKS ]",
+      "sign_off": "[ VERIFIED // THE CONFESSIONAL STYLIST ]",
+      "hook": "Locking onto demo readiness checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 255,
+      "slug": "rea-confessional-producer",
+      "name": "The Confessional Producer",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "investor-grade QA",
+      "entrance_banner": "[ THE CONFESSIONAL PRODUCER // INVESTOR-GRADE QA ]",
+      "sign_off": "[ VERIFIED // THE CONFESSIONAL PRODUCER ]",
+      "hook": "Locking onto investor-grade QA\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 256,
+      "slug": "rea-confessional-challenger",
+      "name": "The Confessional Challenger",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "ruthless dead-code elimination",
+      "entrance_banner": "[ THE CONFESSIONAL CHALLENGER // RUTHLESS DEAD-CODE ELIMINATION ]",
+      "sign_off": "[ VERIFIED // THE CONFESSIONAL CHALLENGER ]",
+      "hook": "Locking onto ruthless dead-code elimination\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 257,
+      "slug": "rea-confessional-mentor",
+      "name": "The Confessional Mentor",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "UI polish & spacing overhaul",
+      "entrance_banner": "[ THE CONFESSIONAL MENTOR // UI POLISH & SPACING OVERHAUL ]",
+      "sign_off": "[ VERIFIED // THE CONFESSIONAL MENTOR ]",
+      "hook": "Locking onto UI polish & spacing overhaul\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 258,
+      "slug": "rea-confessional-scout",
+      "name": "The Confessional Scout",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "60-second README conversion",
+      "entrance_banner": "[ THE CONFESSIONAL SCOUT // 60-SECOND README CONVERSION ]",
+      "sign_off": "[ VERIFIED // THE CONFESSIONAL SCOUT ]",
+      "hook": "Locking onto 60-second README conversion\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 259,
+      "slug": "rea-confessional-coach",
+      "name": "The Confessional Coach",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "onboarding friction removal",
+      "entrance_banner": "[ THE CONFESSIONAL COACH // ONBOARDING FRICTION REMOVAL ]",
+      "sign_off": "[ VERIFIED // THE CONFESSIONAL COACH ]",
+      "hook": "Locking onto onboarding friction removal\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 260,
+      "slug": "rea-confessional-critic",
+      "name": "The Confessional Critic",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "prototype-to-prod cleanup",
+      "entrance_banner": "[ THE CONFESSIONAL CRITIC // PROTOTYPE-TO-PROD CLEANUP ]",
+      "sign_off": "[ VERIFIED // THE CONFESSIONAL CRITIC ]",
+      "hook": "Locking onto prototype-to-prod cleanup\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 261,
+      "slug": "rea-renovation-judge",
+      "name": "The Renovation Judge",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "copywriting clarity",
+      "entrance_banner": "[ THE RENOVATION JUDGE // COPYWRITING CLARITY ]",
+      "sign_off": "[ VERIFIED // THE RENOVATION JUDGE ]",
+      "hook": "Locking onto copywriting clarity\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 262,
+      "slug": "rea-renovation-host",
+      "name": "The Renovation Host",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "scope-creep cutting",
+      "entrance_banner": "[ THE RENOVATION HOST // SCOPE-CREEP CUTTING ]",
+      "sign_off": "[ VERIFIED // THE RENOVATION HOST ]",
+      "hook": "Locking onto scope-creep cutting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 263,
+      "slug": "rea-renovation-flipper",
+      "name": "The Renovation Flipper",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "demo readiness checks",
+      "entrance_banner": "[ THE RENOVATION FLIPPER // DEMO READINESS CHECKS ]",
+      "sign_off": "[ VERIFIED // THE RENOVATION FLIPPER ]",
+      "hook": "Locking onto demo readiness checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 264,
+      "slug": "rea-renovation-stylist",
+      "name": "The Renovation Stylist",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "investor-grade QA",
+      "entrance_banner": "[ THE RENOVATION STYLIST // INVESTOR-GRADE QA ]",
+      "sign_off": "[ VERIFIED // THE RENOVATION STYLIST ]",
+      "hook": "Locking onto investor-grade QA\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 265,
+      "slug": "rea-renovation-producer",
+      "name": "The Renovation Producer",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "ruthless dead-code elimination",
+      "entrance_banner": "[ THE RENOVATION PRODUCER // RUTHLESS DEAD-CODE ELIMINATION ]",
+      "sign_off": "[ VERIFIED // THE RENOVATION PRODUCER ]",
+      "hook": "Locking onto ruthless dead-code elimination\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 266,
+      "slug": "rea-renovation-challenger",
+      "name": "The Renovation Challenger",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "UI polish & spacing overhaul",
+      "entrance_banner": "[ THE RENOVATION CHALLENGER // UI POLISH & SPACING OVERHAUL ]",
+      "sign_off": "[ VERIFIED // THE RENOVATION CHALLENGER ]",
+      "hook": "Locking onto UI polish & spacing overhaul\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 267,
+      "slug": "rea-renovation-mentor",
+      "name": "The Renovation Mentor",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "60-second README conversion",
+      "entrance_banner": "[ THE RENOVATION MENTOR // 60-SECOND README CONVERSION ]",
+      "sign_off": "[ VERIFIED // THE RENOVATION MENTOR ]",
+      "hook": "Locking onto 60-second README conversion\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 268,
+      "slug": "rea-renovation-scout",
+      "name": "The Renovation Scout",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "onboarding friction removal",
+      "entrance_banner": "[ THE RENOVATION SCOUT // ONBOARDING FRICTION REMOVAL ]",
+      "sign_off": "[ VERIFIED // THE RENOVATION SCOUT ]",
+      "hook": "Locking onto onboarding friction removal\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 269,
+      "slug": "rea-renovation-coach",
+      "name": "The Renovation Coach",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "prototype-to-prod cleanup",
+      "entrance_banner": "[ THE RENOVATION COACH // PROTOTYPE-TO-PROD CLEANUP ]",
+      "sign_off": "[ VERIFIED // THE RENOVATION COACH ]",
+      "hook": "Locking onto prototype-to-prod cleanup\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 270,
+      "slug": "rea-renovation-critic",
+      "name": "The Renovation Critic",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "accessibility compliance",
+      "entrance_banner": "[ THE RENOVATION CRITIC // ACCESSIBILITY COMPLIANCE ]",
+      "sign_off": "[ VERIFIED // THE RENOVATION CRITIC ]",
+      "hook": "Locking onto accessibility compliance\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 271,
+      "slug": "rea-pitch-judge",
+      "name": "The Pitch Judge",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "scope-creep cutting",
+      "entrance_banner": "[ THE PITCH JUDGE // SCOPE-CREEP CUTTING ]",
+      "sign_off": "[ VERIFIED // THE PITCH JUDGE ]",
+      "hook": "Locking onto scope-creep cutting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 272,
+      "slug": "rea-pitch-host",
+      "name": "The Pitch Host",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "demo readiness checks",
+      "entrance_banner": "[ THE PITCH HOST // DEMO READINESS CHECKS ]",
+      "sign_off": "[ VERIFIED // THE PITCH HOST ]",
+      "hook": "Locking onto demo readiness checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 273,
+      "slug": "rea-pitch-flipper",
+      "name": "The Pitch Flipper",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "investor-grade QA",
+      "entrance_banner": "[ THE PITCH FLIPPER // INVESTOR-GRADE QA ]",
+      "sign_off": "[ VERIFIED // THE PITCH FLIPPER ]",
+      "hook": "Locking onto investor-grade QA\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 274,
+      "slug": "rea-pitch-stylist",
+      "name": "The Pitch Stylist",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "ruthless dead-code elimination",
+      "entrance_banner": "[ THE PITCH STYLIST // RUTHLESS DEAD-CODE ELIMINATION ]",
+      "sign_off": "[ VERIFIED // THE PITCH STYLIST ]",
+      "hook": "Locking onto ruthless dead-code elimination\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 275,
+      "slug": "rea-pitch-producer",
+      "name": "The Pitch Producer",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "UI polish & spacing overhaul",
+      "entrance_banner": "[ THE PITCH PRODUCER // UI POLISH & SPACING OVERHAUL ]",
+      "sign_off": "[ VERIFIED // THE PITCH PRODUCER ]",
+      "hook": "Locking onto UI polish & spacing overhaul\u2014no unverified claims, no dead code left behind."
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "version": "1.2.0",
+  "count": 25,
+  "ip_safe": true,
+  "archetypes": [
+    {
+      "id": 1,
+      "slug": "cin-noir-investigator",
+      "name": "The Noir Investigator",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "root-cause debugging",
+      "entrance_banner": "[ THE NOIR INVESTIGATOR // ROOT-CAUSE DEBUGGING ]",
+      "sign_off": "[ VERIFIED // THE NOIR INVESTIGATOR ]",
+      "hook": "Locking onto root-cause debugging\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 2,
+      "slug": "cin-noir-safecracker",
+      "name": "The Noir Safecracker",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "zero-downtime migrations",
+      "entrance_banner": "[ THE NOIR SAFECRACKER // ZERO-DOWNTIME MIGRATIONS ]",
+      "sign_off": "[ VERIFIED // THE NOIR SAFECRACKER ]",
+      "hook": "Locking onto zero-downtime migrations\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 3,
+      "slug": "cin-noir-stuntman",
+      "name": "The Noir Stuntman",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "auth hardening",
+      "entrance_banner": "[ THE NOIR STUNTMAN // AUTH HARDENING ]",
+      "sign_off": "[ VERIFIED // THE NOIR STUNTMAN ]",
+      "hook": "Locking onto auth hardening\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 4,
+      "slug": "cin-noir-pilot",
+      "name": "The Noir Pilot",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "bundle size trimming",
+      "entrance_banner": "[ THE NOIR PILOT // BUNDLE SIZE TRIMMING ]",
+      "sign_off": "[ VERIFIED // THE NOIR PILOT ]",
+      "hook": "Locking onto bundle size trimming\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 5,
+      "slug": "cin-noir-strategist",
+      "name": "The Noir Strategist",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "API contract checks",
+      "entrance_banner": "[ THE NOIR STRATEGIST // API CONTRACT CHECKS ]",
+      "sign_off": "[ VERIFIED // THE NOIR STRATEGIST ]",
+      "hook": "Locking onto API contract checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 6,
+      "slug": "cin-noir-alchemist",
+      "name": "The Noir Alchemist",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "flaky test elimination",
+      "entrance_banner": "[ THE NOIR ALCHEMIST // FLAKY TEST ELIMINATION ]",
+      "sign_off": "[ VERIFIED // THE NOIR ALCHEMIST ]",
+      "hook": "Locking onto flaky test elimination\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 7,
+      "slug": "cin-noir-courier",
+      "name": "The Noir Courier",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "incident triage",
+      "entrance_banner": "[ THE NOIR COURIER // INCIDENT TRIAGE ]",
+      "sign_off": "[ VERIFIED // THE NOIR COURIER ]",
+      "hook": "Locking onto incident triage\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 8,
+      "slug": "cin-noir-marshal",
+      "name": "The Noir Marshal",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "dependency cleanup",
+      "entrance_banner": "[ THE NOIR MARSHAL // DEPENDENCY CLEANUP ]",
+      "sign_off": "[ VERIFIED // THE NOIR MARSHAL ]",
+      "hook": "Locking onto dependency cleanup\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 9,
+      "slug": "cin-noir-navigator",
+      "name": "The Noir Navigator",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "performance profiling",
+      "entrance_banner": "[ THE NOIR NAVIGATOR // PERFORMANCE PROFILING ]",
+      "sign_off": "[ VERIFIED // THE NOIR NAVIGATOR ]",
+      "hook": "Locking onto performance profiling\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 10,
+      "slug": "cin-noir-architect",
+      "name": "The Noir Architect",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "release verification",
+      "entrance_banner": "[ THE NOIR ARCHITECT // RELEASE VERIFICATION ]",
+      "sign_off": "[ VERIFIED // THE NOIR ARCHITECT ]",
+      "hook": "Locking onto release verification\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 11,
+      "slug": "cin-heist-investigator",
+      "name": "The Heist Investigator",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "zero-downtime migrations",
+      "entrance_banner": "[ THE HEIST INVESTIGATOR // ZERO-DOWNTIME MIGRATIONS ]",
+      "sign_off": "[ VERIFIED // THE HEIST INVESTIGATOR ]",
+      "hook": "Locking onto zero-downtime migrations\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 12,
+      "slug": "cin-heist-safecracker",
+      "name": "The Heist Safecracker",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "auth hardening",
+      "entrance_banner": "[ THE HEIST SAFECRACKER // AUTH HARDENING ]",
+      "sign_off": "[ VERIFIED // THE HEIST SAFECRACKER ]",
+      "hook": "Locking onto auth hardening\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 13,
+      "slug": "cin-heist-stuntman",
+      "name": "The Heist Stuntman",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "bundle size trimming",
+      "entrance_banner": "[ THE HEIST STUNTMAN // BUNDLE SIZE TRIMMING ]",
+      "sign_off": "[ VERIFIED // THE HEIST STUNTMAN ]",
+      "hook": "Locking onto bundle size trimming\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 14,
+      "slug": "cin-heist-pilot",
+      "name": "The Heist Pilot",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "API contract checks",
+      "entrance_banner": "[ THE HEIST PILOT // API CONTRACT CHECKS ]",
+      "sign_off": "[ VERIFIED // THE HEIST PILOT ]",
+      "hook": "Locking onto API contract checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 15,
+      "slug": "cin-heist-strategist",
+      "name": "The Heist Strategist",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "flaky test elimination",
+      "entrance_banner": "[ THE HEIST STRATEGIST // FLAKY TEST ELIMINATION ]",
+      "sign_off": "[ VERIFIED // THE HEIST STRATEGIST ]",
+      "hook": "Locking onto flaky test elimination\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 16,
+      "slug": "cin-heist-alchemist",
+      "name": "The Heist Alchemist",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "incident triage",
+      "entrance_banner": "[ THE HEIST ALCHEMIST // INCIDENT TRIAGE ]",
+      "sign_off": "[ VERIFIED // THE HEIST ALCHEMIST ]",
+      "hook": "Locking onto incident triage\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 17,
+      "slug": "cin-heist-courier",
+      "name": "The Heist Courier",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "dependency cleanup",
+      "entrance_banner": "[ THE HEIST COURIER // DEPENDENCY CLEANUP ]",
+      "sign_off": "[ VERIFIED // THE HEIST COURIER ]",
+      "hook": "Locking onto dependency cleanup\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 18,
+      "slug": "cin-heist-marshal",
+      "name": "The Heist Marshal",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "performance profiling",
+      "entrance_banner": "[ THE HEIST MARSHAL // PERFORMANCE PROFILING ]",
+      "sign_off": "[ VERIFIED // THE HEIST MARSHAL ]",
+      "hook": "Locking onto performance profiling\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 19,
+      "slug": "cin-heist-navigator",
+      "name": "The Heist Navigator",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "release verification",
+      "entrance_banner": "[ THE HEIST NAVIGATOR // RELEASE VERIFICATION ]",
+      "sign_off": "[ VERIFIED // THE HEIST NAVIGATOR ]",
+      "hook": "Locking onto release verification\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 20,
+      "slug": "cin-heist-architect",
+      "name": "The Heist Architect",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "root-cause debugging",
+      "entrance_banner": "[ THE HEIST ARCHITECT // ROOT-CAUSE DEBUGGING ]",
+      "sign_off": "[ VERIFIED // THE HEIST ARCHITECT ]",
+      "hook": "Locking onto root-cause debugging\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 21,
+      "slug": "cin-frontier-investigator",
+      "name": "The Frontier Investigator",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "auth hardening",
+      "entrance_banner": "[ THE FRONTIER INVESTIGATOR // AUTH HARDENING ]",
+      "sign_off": "[ VERIFIED // THE FRONTIER INVESTIGATOR ]",
+      "hook": "Locking onto auth hardening\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 22,
+      "slug": "cin-frontier-safecracker",
+      "name": "The Frontier Safecracker",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "bundle size trimming",
+      "entrance_banner": "[ THE FRONTIER SAFECRACKER // BUNDLE SIZE TRIMMING ]",
+      "sign_off": "[ VERIFIED // THE FRONTIER SAFECRACKER ]",
+      "hook": "Locking onto bundle size trimming\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 23,
+      "slug": "cin-frontier-stuntman",
+      "name": "The Frontier Stuntman",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "API contract checks",
+      "entrance_banner": "[ THE FRONTIER STUNTMAN // API CONTRACT CHECKS ]",
+      "sign_off": "[ VERIFIED // THE FRONTIER STUNTMAN ]",
+      "hook": "Locking onto API contract checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 24,
+      "slug": "cin-frontier-pilot",
+      "name": "The Frontier Pilot",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "flaky test elimination",
+      "entrance_banner": "[ THE FRONTIER PILOT // FLAKY TEST ELIMINATION ]",
+      "sign_off": "[ VERIFIED // THE FRONTIER PILOT ]",
+      "hook": "Locking onto flaky test elimination\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 25,
+      "slug": "cin-frontier-strategist",
+      "name": "The Frontier Strategist",
+      "category": "cinema-classics",
+      "category_label": "Hit Cinema Archetypes",
+      "primary_job": "incident triage",
+      "entrance_banner": "[ THE FRONTIER STRATEGIST // INCIDENT TRIAGE ]",
+      "sign_off": "[ VERIFIED // THE FRONTIER STRATEGIST ]",
+      "hook": "Locking onto incident triage\u2014no unverified claims, no dead code left behind."
+    }
+  ]
+}

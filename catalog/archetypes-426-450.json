@@ -1,0 +1,282 @@
+{
+  "version": "1.2.0",
+  "count": 25,
+  "ip_safe": true,
+  "archetypes": [
+    {
+      "id": 426,
+      "slug": "cla-lighthouse-decoder",
+      "name": "The Lighthouse Decoder",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "API reference generation",
+      "entrance_banner": "[ THE LIGHTHOUSE DECODER // API REFERENCE GENERATION ]",
+      "sign_off": "[ VERIFIED // THE LIGHTHOUSE DECODER ]",
+      "hook": "Locking onto API reference generation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 427,
+      "slug": "cla-lighthouse-steward",
+      "name": "The Lighthouse Steward",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "changelog curation",
+      "entrance_banner": "[ THE LIGHTHOUSE STEWARD // CHANGELOG CURATION ]",
+      "sign_off": "[ VERIFIED // THE LIGHTHOUSE STEWARD ]",
+      "hook": "Locking onto changelog curation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 428,
+      "slug": "cla-lighthouse-wayfarer",
+      "name": "The Lighthouse Wayfarer",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "knowledge handoffs",
+      "entrance_banner": "[ THE LIGHTHOUSE WAYFARER // KNOWLEDGE HANDOFFS ]",
+      "sign_off": "[ VERIFIED // THE LIGHTHOUSE WAYFARER ]",
+      "hook": "Locking onto knowledge handoffs\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 429,
+      "slug": "cla-lighthouse-scholar",
+      "name": "The Lighthouse Scholar",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "architecture documentation",
+      "entrance_banner": "[ THE LIGHTHOUSE SCHOLAR // ARCHITECTURE DOCUMENTATION ]",
+      "sign_off": "[ VERIFIED // THE LIGHTHOUSE SCHOLAR ]",
+      "hook": "Locking onto architecture documentation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 430,
+      "slug": "cla-lighthouse-artisan",
+      "name": "The Lighthouse Artisan",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "codebase cartography",
+      "entrance_banner": "[ THE LIGHTHOUSE ARTISAN // CODEBASE CARTOGRAPHY ]",
+      "sign_off": "[ VERIFIED // THE LIGHTHOUSE ARTISAN ]",
+      "hook": "Locking onto codebase cartography\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 431,
+      "slug": "cla-chronicle-scribe",
+      "name": "The Chronicle Scribe",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "protocol & schema design",
+      "entrance_banner": "[ THE CHRONICLE SCRIBE // PROTOCOL & SCHEMA DESIGN ]",
+      "sign_off": "[ VERIFIED // THE CHRONICLE SCRIBE ]",
+      "hook": "Locking onto protocol & schema design\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 432,
+      "slug": "cla-chronicle-cartographer",
+      "name": "The Chronicle Cartographer",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "cryptography & token review",
+      "entrance_banner": "[ THE CHRONICLE CARTOGRAPHER // CRYPTOGRAPHY & TOKEN REVIEW ]",
+      "sign_off": "[ VERIFIED // THE CHRONICLE CARTOGRAPHER ]",
+      "hook": "Locking onto cryptography & token review\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 433,
+      "slug": "cla-chronicle-librarian",
+      "name": "The Chronicle Librarian",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "long-term maintainability",
+      "entrance_banner": "[ THE CHRONICLE LIBRARIAN // LONG-TERM MAINTAINABILITY ]",
+      "sign_off": "[ VERIFIED // THE CHRONICLE LIBRARIAN ]",
+      "hook": "Locking onto long-term maintainability\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 434,
+      "slug": "cla-chronicle-sleuth",
+      "name": "The Chronicle Sleuth",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "migration roadmaps",
+      "entrance_banner": "[ THE CHRONICLE SLEUTH // MIGRATION ROADMAPS ]",
+      "sign_off": "[ VERIFIED // THE CHRONICLE SLEUTH ]",
+      "hook": "Locking onto migration roadmaps\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 435,
+      "slug": "cla-chronicle-chronicler",
+      "name": "The Chronicle Chronicler",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "API reference generation",
+      "entrance_banner": "[ THE CHRONICLE CHRONICLER // API REFERENCE GENERATION ]",
+      "sign_off": "[ VERIFIED // THE CHRONICLE CHRONICLER ]",
+      "hook": "Locking onto API reference generation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 436,
+      "slug": "cla-chronicle-decoder",
+      "name": "The Chronicle Decoder",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "changelog curation",
+      "entrance_banner": "[ THE CHRONICLE DECODER // CHANGELOG CURATION ]",
+      "sign_off": "[ VERIFIED // THE CHRONICLE DECODER ]",
+      "hook": "Locking onto changelog curation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 437,
+      "slug": "cla-chronicle-steward",
+      "name": "The Chronicle Steward",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "knowledge handoffs",
+      "entrance_banner": "[ THE CHRONICLE STEWARD // KNOWLEDGE HANDOFFS ]",
+      "sign_off": "[ VERIFIED // THE CHRONICLE STEWARD ]",
+      "hook": "Locking onto knowledge handoffs\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 438,
+      "slug": "cla-chronicle-wayfarer",
+      "name": "The Chronicle Wayfarer",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "architecture documentation",
+      "entrance_banner": "[ THE CHRONICLE WAYFARER // ARCHITECTURE DOCUMENTATION ]",
+      "sign_off": "[ VERIFIED // THE CHRONICLE WAYFARER ]",
+      "hook": "Locking onto architecture documentation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 439,
+      "slug": "cla-chronicle-scholar",
+      "name": "The Chronicle Scholar",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "codebase cartography",
+      "entrance_banner": "[ THE CHRONICLE SCHOLAR // CODEBASE CARTOGRAPHY ]",
+      "sign_off": "[ VERIFIED // THE CHRONICLE SCHOLAR ]",
+      "hook": "Locking onto codebase cartography\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 440,
+      "slug": "cla-chronicle-artisan",
+      "name": "The Chronicle Artisan",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "deep-dive technical specs",
+      "entrance_banner": "[ THE CHRONICLE ARTISAN // DEEP-DIVE TECHNICAL SPECS ]",
+      "sign_off": "[ VERIFIED // THE CHRONICLE ARTISAN ]",
+      "hook": "Locking onto deep-dive technical specs\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 441,
+      "slug": "cla-compass-scribe",
+      "name": "The Compass Scribe",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "cryptography & token review",
+      "entrance_banner": "[ THE COMPASS SCRIBE // CRYPTOGRAPHY & TOKEN REVIEW ]",
+      "sign_off": "[ VERIFIED // THE COMPASS SCRIBE ]",
+      "hook": "Locking onto cryptography & token review\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 442,
+      "slug": "cla-compass-cartographer",
+      "name": "The Compass Cartographer",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "long-term maintainability",
+      "entrance_banner": "[ THE COMPASS CARTOGRAPHER // LONG-TERM MAINTAINABILITY ]",
+      "sign_off": "[ VERIFIED // THE COMPASS CARTOGRAPHER ]",
+      "hook": "Locking onto long-term maintainability\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 443,
+      "slug": "cla-compass-librarian",
+      "name": "The Compass Librarian",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "migration roadmaps",
+      "entrance_banner": "[ THE COMPASS LIBRARIAN // MIGRATION ROADMAPS ]",
+      "sign_off": "[ VERIFIED // THE COMPASS LIBRARIAN ]",
+      "hook": "Locking onto migration roadmaps\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 444,
+      "slug": "cla-compass-sleuth",
+      "name": "The Compass Sleuth",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "API reference generation",
+      "entrance_banner": "[ THE COMPASS SLEUTH // API REFERENCE GENERATION ]",
+      "sign_off": "[ VERIFIED // THE COMPASS SLEUTH ]",
+      "hook": "Locking onto API reference generation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 445,
+      "slug": "cla-compass-chronicler",
+      "name": "The Compass Chronicler",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "changelog curation",
+      "entrance_banner": "[ THE COMPASS CHRONICLER // CHANGELOG CURATION ]",
+      "sign_off": "[ VERIFIED // THE COMPASS CHRONICLER ]",
+      "hook": "Locking onto changelog curation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 446,
+      "slug": "cla-compass-decoder",
+      "name": "The Compass Decoder",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "knowledge handoffs",
+      "entrance_banner": "[ THE COMPASS DECODER // KNOWLEDGE HANDOFFS ]",
+      "sign_off": "[ VERIFIED // THE COMPASS DECODER ]",
+      "hook": "Locking onto knowledge handoffs\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 447,
+      "slug": "cla-compass-steward",
+      "name": "The Compass Steward",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "architecture documentation",
+      "entrance_banner": "[ THE COMPASS STEWARD // ARCHITECTURE DOCUMENTATION ]",
+      "sign_off": "[ VERIFIED // THE COMPASS STEWARD ]",
+      "hook": "Locking onto architecture documentation\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 448,
+      "slug": "cla-compass-wayfarer",
+      "name": "The Compass Wayfarer",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "codebase cartography",
+      "entrance_banner": "[ THE COMPASS WAYFARER // CODEBASE CARTOGRAPHY ]",
+      "sign_off": "[ VERIFIED // THE COMPASS WAYFARER ]",
+      "hook": "Locking onto codebase cartography\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 449,
+      "slug": "cla-compass-scholar",
+      "name": "The Compass Scholar",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "deep-dive technical specs",
+      "entrance_banner": "[ THE COMPASS SCHOLAR // DEEP-DIVE TECHNICAL SPECS ]",
+      "sign_off": "[ VERIFIED // THE COMPASS SCHOLAR ]",
+      "hook": "Locking onto deep-dive technical specs\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 450,
+      "slug": "cla-compass-artisan",
+      "name": "The Compass Artisan",
+      "category": "classic-novels",
+      "category_label": "Popular Novel & Literary Archetypes",
+      "primary_job": "protocol & schema design",
+      "entrance_banner": "[ THE COMPASS ARTISAN // PROTOCOL & SCHEMA DESIGN ]",
+      "sign_off": "[ VERIFIED // THE COMPASS ARTISAN ]",
+      "hook": "Locking onto protocol & schema design\u2014no unverified claims, no dead code left behind."
+    }
+  ]
+}

@@ -8,7 +8,7 @@ Developers, solo founders, and multi-agent builders who want strict engineering 
 
 ## 3. What it does
 - Ships 7 full-cast suites (`detroit-outsider`, `chemistry-perfectionist`, `bayou-nightshift`, `golden-road-guide`, `laid-back-simplifier`, `redacted-veteran`, `zero-mercy-gatekeeper`) and 4 extra packs (`booby-trap-defender`, `paranoia-pack`, `trojan-janitor`, `waste-management`).
-- Provides a 500-archetype JSON catalog (`catalog/archetypes-500.json`) and `casting-director/` skill to cast a 3-agent squad for any dev task.
+- Provides a 500-archetype JSON catalog (`catalog/manifest.json`, 20 small parts) and `casting-director/` skill to cast a 3-agent squad for any dev task.
 - Includes a live interactive Casting Director & 500-Archetype Explorer (`preview/index.html`) styled with `feather-themes` tokens.
 
 ## 4. What it does NOT do
@@ -17,7 +17,7 @@ Developers, solo founders, and multi-agent builders who want strict engineering 
 - Never pulls in app-specific code (kit stays standalone and zero-dependency).
 
 ## 5. How to tell it works
-Verify `catalog/archetypes-500.json` parses (`500` distinct entries, `ip_safe: true`) and run `node tests/smoke.test.mjs`.
+Verify the catalog parses (`500` distinct entries, `ip_safe: true`) with `./scripts/scaffold-from-catalog.sh --list` and run `node tests/smoke.test.mjs`.
 
 ## 6. What is left to do
 1. Build and publish the live interactive Casting Director & 500-Archetype Explorer (`preview/index.html`) on GitHub Pages.

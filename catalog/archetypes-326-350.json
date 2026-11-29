@@ -1,0 +1,282 @@
+{
+  "version": "1.2.0",
+  "count": 25,
+  "ip_safe": true,
+  "archetypes": [
+    {
+      "id": 326,
+      "slug": "gam-jackpot-panelist",
+      "name": "The Jackpot Panelist",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "coverage scoring",
+      "entrance_banner": "[ THE JACKPOT PANELIST // COVERAGE SCORING ]",
+      "sign_off": "[ VERIFIED // THE JACKPOT PANELIST ]",
+      "hook": "Locking onto coverage scoring\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 327,
+      "slug": "gam-jackpot-riddler",
+      "name": "The Jackpot Riddler",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "sanity-check checklists",
+      "entrance_banner": "[ THE JACKPOT RIDDLER // SANITY-CHECK CHECKLISTS ]",
+      "sign_off": "[ VERIFIED // THE JACKPOT RIDDLER ]",
+      "hook": "Locking onto sanity-check checklists\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 328,
+      "slug": "gam-jackpot-banker",
+      "name": "The Jackpot Banker",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "release-day countdowns",
+      "entrance_banner": "[ THE JACKPOT BANKER // RELEASE-DAY COUNTDOWNS ]",
+      "sign_off": "[ VERIFIED // THE JACKPOT BANKER ]",
+      "hook": "Locking onto release-day countdowns\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 329,
+      "slug": "gam-jackpot-challenger",
+      "name": "The Jackpot Challenger",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "rapid smoke testing",
+      "entrance_banner": "[ THE JACKPOT CHALLENGER // RAPID SMOKE TESTING ]",
+      "sign_off": "[ VERIFIED // THE JACKPOT CHALLENGER ]",
+      "hook": "Locking onto rapid smoke testing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 330,
+      "slug": "gam-jackpot-announcer",
+      "name": "The Jackpot Announcer",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "strict binary pass/fail gates",
+      "entrance_banner": "[ THE JACKPOT ANNOUNCER // STRICT BINARY PASS/FAIL GATES ]",
+      "sign_off": "[ VERIFIED // THE JACKPOT ANNOUNCER ]",
+      "hook": "Locking onto strict binary pass/fail gates\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 331,
+      "slug": "gam-trivia-quizmaster",
+      "name": "The Trivia Quizmaster",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "timeout enforcement",
+      "entrance_banner": "[ THE TRIVIA QUIZMASTER // TIMEOUT ENFORCEMENT ]",
+      "sign_off": "[ VERIFIED // THE TRIVIA QUIZMASTER ]",
+      "hook": "Locking onto timeout enforcement\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 332,
+      "slug": "gam-trivia-timer",
+      "name": "The Trivia Timer",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "regression quiz suites",
+      "entrance_banner": "[ THE TRIVIA TIMER // REGRESSION QUIZ SUITES ]",
+      "sign_off": "[ VERIFIED // THE TRIVIA TIMER ]",
+      "hook": "Locking onto regression quiz suites\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 333,
+      "slug": "gam-trivia-scorekeeper",
+      "name": "The Trivia Scorekeeper",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "config diffing",
+      "entrance_banner": "[ THE TRIVIA SCOREKEEPER // CONFIG DIFFING ]",
+      "sign_off": "[ VERIFIED // THE TRIVIA SCOREKEEPER ]",
+      "hook": "Locking onto config diffing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 334,
+      "slug": "gam-trivia-fact-checker",
+      "name": "The Trivia Fact-Checker",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "latency budgeting",
+      "entrance_banner": "[ THE TRIVIA FACT-CHECKER // LATENCY BUDGETING ]",
+      "sign_off": "[ VERIFIED // THE TRIVIA FACT-CHECKER ]",
+      "hook": "Locking onto latency budgeting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 335,
+      "slug": "gam-trivia-contestant",
+      "name": "The Trivia Contestant",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "coverage scoring",
+      "entrance_banner": "[ THE TRIVIA CONTESTANT // COVERAGE SCORING ]",
+      "sign_off": "[ VERIFIED // THE TRIVIA CONTESTANT ]",
+      "hook": "Locking onto coverage scoring\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 336,
+      "slug": "gam-trivia-panelist",
+      "name": "The Trivia Panelist",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "sanity-check checklists",
+      "entrance_banner": "[ THE TRIVIA PANELIST // SANITY-CHECK CHECKLISTS ]",
+      "sign_off": "[ VERIFIED // THE TRIVIA PANELIST ]",
+      "hook": "Locking onto sanity-check checklists\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 337,
+      "slug": "gam-trivia-riddler",
+      "name": "The Trivia Riddler",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "release-day countdowns",
+      "entrance_banner": "[ THE TRIVIA RIDDLER // RELEASE-DAY COUNTDOWNS ]",
+      "sign_off": "[ VERIFIED // THE TRIVIA RIDDLER ]",
+      "hook": "Locking onto release-day countdowns\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 338,
+      "slug": "gam-trivia-banker",
+      "name": "The Trivia Banker",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "rapid smoke testing",
+      "entrance_banner": "[ THE TRIVIA BANKER // RAPID SMOKE TESTING ]",
+      "sign_off": "[ VERIFIED // THE TRIVIA BANKER ]",
+      "hook": "Locking onto rapid smoke testing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 339,
+      "slug": "gam-trivia-challenger",
+      "name": "The Trivia Challenger",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "strict binary pass/fail gates",
+      "entrance_banner": "[ THE TRIVIA CHALLENGER // STRICT BINARY PASS/FAIL GATES ]",
+      "sign_off": "[ VERIFIED // THE TRIVIA CHALLENGER ]",
+      "hook": "Locking onto strict binary pass/fail gates\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 340,
+      "slug": "gam-trivia-announcer",
+      "name": "The Trivia Announcer",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "edge-case fuzzing",
+      "entrance_banner": "[ THE TRIVIA ANNOUNCER // EDGE-CASE FUZZING ]",
+      "sign_off": "[ VERIFIED // THE TRIVIA ANNOUNCER ]",
+      "hook": "Locking onto edge-case fuzzing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 341,
+      "slug": "gam-vault-quizmaster",
+      "name": "The Vault Quizmaster",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "regression quiz suites",
+      "entrance_banner": "[ THE VAULT QUIZMASTER // REGRESSION QUIZ SUITES ]",
+      "sign_off": "[ VERIFIED // THE VAULT QUIZMASTER ]",
+      "hook": "Locking onto regression quiz suites\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 342,
+      "slug": "gam-vault-timer",
+      "name": "The Vault Timer",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "config diffing",
+      "entrance_banner": "[ THE VAULT TIMER // CONFIG DIFFING ]",
+      "sign_off": "[ VERIFIED // THE VAULT TIMER ]",
+      "hook": "Locking onto config diffing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 343,
+      "slug": "gam-vault-scorekeeper",
+      "name": "The Vault Scorekeeper",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "latency budgeting",
+      "entrance_banner": "[ THE VAULT SCOREKEEPER // LATENCY BUDGETING ]",
+      "sign_off": "[ VERIFIED // THE VAULT SCOREKEEPER ]",
+      "hook": "Locking onto latency budgeting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 344,
+      "slug": "gam-vault-fact-checker",
+      "name": "The Vault Fact-Checker",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "coverage scoring",
+      "entrance_banner": "[ THE VAULT FACT-CHECKER // COVERAGE SCORING ]",
+      "sign_off": "[ VERIFIED // THE VAULT FACT-CHECKER ]",
+      "hook": "Locking onto coverage scoring\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 345,
+      "slug": "gam-vault-contestant",
+      "name": "The Vault Contestant",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "sanity-check checklists",
+      "entrance_banner": "[ THE VAULT CONTESTANT // SANITY-CHECK CHECKLISTS ]",
+      "sign_off": "[ VERIFIED // THE VAULT CONTESTANT ]",
+      "hook": "Locking onto sanity-check checklists\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 346,
+      "slug": "gam-vault-panelist",
+      "name": "The Vault Panelist",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "release-day countdowns",
+      "entrance_banner": "[ THE VAULT PANELIST // RELEASE-DAY COUNTDOWNS ]",
+      "sign_off": "[ VERIFIED // THE VAULT PANELIST ]",
+      "hook": "Locking onto release-day countdowns\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 347,
+      "slug": "gam-vault-riddler",
+      "name": "The Vault Riddler",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "rapid smoke testing",
+      "entrance_banner": "[ THE VAULT RIDDLER // RAPID SMOKE TESTING ]",
+      "sign_off": "[ VERIFIED // THE VAULT RIDDLER ]",
+      "hook": "Locking onto rapid smoke testing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 348,
+      "slug": "gam-vault-banker",
+      "name": "The Vault Banker",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "strict binary pass/fail gates",
+      "entrance_banner": "[ THE VAULT BANKER // STRICT BINARY PASS/FAIL GATES ]",
+      "sign_off": "[ VERIFIED // THE VAULT BANKER ]",
+      "hook": "Locking onto strict binary pass/fail gates\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 349,
+      "slug": "gam-vault-challenger",
+      "name": "The Vault Challenger",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "edge-case fuzzing",
+      "entrance_banner": "[ THE VAULT CHALLENGER // EDGE-CASE FUZZING ]",
+      "sign_off": "[ VERIFIED // THE VAULT CHALLENGER ]",
+      "hook": "Locking onto edge-case fuzzing\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 350,
+      "slug": "gam-vault-announcer",
+      "name": "The Vault Announcer",
+      "category": "game-shows",
+      "category_label": "Game Show Archetypes",
+      "primary_job": "timeout enforcement",
+      "entrance_banner": "[ THE VAULT ANNOUNCER // TIMEOUT ENFORCEMENT ]",
+      "sign_off": "[ VERIFIED // THE VAULT ANNOUNCER ]",
+      "hook": "Locking onto timeout enforcement\u2014no unverified claims, no dead code left behind."
+    }
+  ]
+}

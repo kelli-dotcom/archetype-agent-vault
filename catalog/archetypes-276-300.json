@@ -1,0 +1,282 @@
+{
+  "version": "1.2.0",
+  "count": 25,
+  "ip_safe": true,
+  "archetypes": [
+    {
+      "id": 276,
+      "slug": "rea-pitch-challenger",
+      "name": "The Pitch Challenger",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "60-second README conversion",
+      "entrance_banner": "[ THE PITCH CHALLENGER // 60-SECOND README CONVERSION ]",
+      "sign_off": "[ VERIFIED // THE PITCH CHALLENGER ]",
+      "hook": "Locking onto 60-second README conversion\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 277,
+      "slug": "rea-pitch-mentor",
+      "name": "The Pitch Mentor",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "onboarding friction removal",
+      "entrance_banner": "[ THE PITCH MENTOR // ONBOARDING FRICTION REMOVAL ]",
+      "sign_off": "[ VERIFIED // THE PITCH MENTOR ]",
+      "hook": "Locking onto onboarding friction removal\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 278,
+      "slug": "rea-pitch-scout",
+      "name": "The Pitch Scout",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "prototype-to-prod cleanup",
+      "entrance_banner": "[ THE PITCH SCOUT // PROTOTYPE-TO-PROD CLEANUP ]",
+      "sign_off": "[ VERIFIED // THE PITCH SCOUT ]",
+      "hook": "Locking onto prototype-to-prod cleanup\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 279,
+      "slug": "rea-pitch-coach",
+      "name": "The Pitch Coach",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "accessibility compliance",
+      "entrance_banner": "[ THE PITCH COACH // ACCESSIBILITY COMPLIANCE ]",
+      "sign_off": "[ VERIFIED // THE PITCH COACH ]",
+      "hook": "Locking onto accessibility compliance\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 280,
+      "slug": "rea-pitch-critic",
+      "name": "The Pitch Critic",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "copywriting clarity",
+      "entrance_banner": "[ THE PITCH CRITIC // COPYWRITING CLARITY ]",
+      "sign_off": "[ VERIFIED // THE PITCH CRITIC ]",
+      "hook": "Locking onto copywriting clarity\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 281,
+      "slug": "rea-survival-judge",
+      "name": "The Survival Judge",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "demo readiness checks",
+      "entrance_banner": "[ THE SURVIVAL JUDGE // DEMO READINESS CHECKS ]",
+      "sign_off": "[ VERIFIED // THE SURVIVAL JUDGE ]",
+      "hook": "Locking onto demo readiness checks\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 282,
+      "slug": "rea-survival-host",
+      "name": "The Survival Host",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "investor-grade QA",
+      "entrance_banner": "[ THE SURVIVAL HOST // INVESTOR-GRADE QA ]",
+      "sign_off": "[ VERIFIED // THE SURVIVAL HOST ]",
+      "hook": "Locking onto investor-grade QA\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 283,
+      "slug": "rea-survival-flipper",
+      "name": "The Survival Flipper",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "ruthless dead-code elimination",
+      "entrance_banner": "[ THE SURVIVAL FLIPPER // RUTHLESS DEAD-CODE ELIMINATION ]",
+      "sign_off": "[ VERIFIED // THE SURVIVAL FLIPPER ]",
+      "hook": "Locking onto ruthless dead-code elimination\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 284,
+      "slug": "rea-survival-stylist",
+      "name": "The Survival Stylist",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "UI polish & spacing overhaul",
+      "entrance_banner": "[ THE SURVIVAL STYLIST // UI POLISH & SPACING OVERHAUL ]",
+      "sign_off": "[ VERIFIED // THE SURVIVAL STYLIST ]",
+      "hook": "Locking onto UI polish & spacing overhaul\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 285,
+      "slug": "rea-survival-producer",
+      "name": "The Survival Producer",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "60-second README conversion",
+      "entrance_banner": "[ THE SURVIVAL PRODUCER // 60-SECOND README CONVERSION ]",
+      "sign_off": "[ VERIFIED // THE SURVIVAL PRODUCER ]",
+      "hook": "Locking onto 60-second README conversion\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 286,
+      "slug": "rea-survival-challenger",
+      "name": "The Survival Challenger",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "onboarding friction removal",
+      "entrance_banner": "[ THE SURVIVAL CHALLENGER // ONBOARDING FRICTION REMOVAL ]",
+      "sign_off": "[ VERIFIED // THE SURVIVAL CHALLENGER ]",
+      "hook": "Locking onto onboarding friction removal\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 287,
+      "slug": "rea-survival-mentor",
+      "name": "The Survival Mentor",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "prototype-to-prod cleanup",
+      "entrance_banner": "[ THE SURVIVAL MENTOR // PROTOTYPE-TO-PROD CLEANUP ]",
+      "sign_off": "[ VERIFIED // THE SURVIVAL MENTOR ]",
+      "hook": "Locking onto prototype-to-prod cleanup\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 288,
+      "slug": "rea-survival-scout",
+      "name": "The Survival Scout",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "accessibility compliance",
+      "entrance_banner": "[ THE SURVIVAL SCOUT // ACCESSIBILITY COMPLIANCE ]",
+      "sign_off": "[ VERIFIED // THE SURVIVAL SCOUT ]",
+      "hook": "Locking onto accessibility compliance\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 289,
+      "slug": "rea-survival-coach",
+      "name": "The Survival Coach",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "copywriting clarity",
+      "entrance_banner": "[ THE SURVIVAL COACH // COPYWRITING CLARITY ]",
+      "sign_off": "[ VERIFIED // THE SURVIVAL COACH ]",
+      "hook": "Locking onto copywriting clarity\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 290,
+      "slug": "rea-survival-critic",
+      "name": "The Survival Critic",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "scope-creep cutting",
+      "entrance_banner": "[ THE SURVIVAL CRITIC // SCOPE-CREEP CUTTING ]",
+      "sign_off": "[ VERIFIED // THE SURVIVAL CRITIC ]",
+      "hook": "Locking onto scope-creep cutting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 291,
+      "slug": "rea-backstage-judge",
+      "name": "The Backstage Judge",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "investor-grade QA",
+      "entrance_banner": "[ THE BACKSTAGE JUDGE // INVESTOR-GRADE QA ]",
+      "sign_off": "[ VERIFIED // THE BACKSTAGE JUDGE ]",
+      "hook": "Locking onto investor-grade QA\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 292,
+      "slug": "rea-backstage-host",
+      "name": "The Backstage Host",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "ruthless dead-code elimination",
+      "entrance_banner": "[ THE BACKSTAGE HOST // RUTHLESS DEAD-CODE ELIMINATION ]",
+      "sign_off": "[ VERIFIED // THE BACKSTAGE HOST ]",
+      "hook": "Locking onto ruthless dead-code elimination\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 293,
+      "slug": "rea-backstage-flipper",
+      "name": "The Backstage Flipper",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "UI polish & spacing overhaul",
+      "entrance_banner": "[ THE BACKSTAGE FLIPPER // UI POLISH & SPACING OVERHAUL ]",
+      "sign_off": "[ VERIFIED // THE BACKSTAGE FLIPPER ]",
+      "hook": "Locking onto UI polish & spacing overhaul\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 294,
+      "slug": "rea-backstage-stylist",
+      "name": "The Backstage Stylist",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "60-second README conversion",
+      "entrance_banner": "[ THE BACKSTAGE STYLIST // 60-SECOND README CONVERSION ]",
+      "sign_off": "[ VERIFIED // THE BACKSTAGE STYLIST ]",
+      "hook": "Locking onto 60-second README conversion\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 295,
+      "slug": "rea-backstage-producer",
+      "name": "The Backstage Producer",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "onboarding friction removal",
+      "entrance_banner": "[ THE BACKSTAGE PRODUCER // ONBOARDING FRICTION REMOVAL ]",
+      "sign_off": "[ VERIFIED // THE BACKSTAGE PRODUCER ]",
+      "hook": "Locking onto onboarding friction removal\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 296,
+      "slug": "rea-backstage-challenger",
+      "name": "The Backstage Challenger",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "prototype-to-prod cleanup",
+      "entrance_banner": "[ THE BACKSTAGE CHALLENGER // PROTOTYPE-TO-PROD CLEANUP ]",
+      "sign_off": "[ VERIFIED // THE BACKSTAGE CHALLENGER ]",
+      "hook": "Locking onto prototype-to-prod cleanup\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 297,
+      "slug": "rea-backstage-mentor",
+      "name": "The Backstage Mentor",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "accessibility compliance",
+      "entrance_banner": "[ THE BACKSTAGE MENTOR // ACCESSIBILITY COMPLIANCE ]",
+      "sign_off": "[ VERIFIED // THE BACKSTAGE MENTOR ]",
+      "hook": "Locking onto accessibility compliance\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 298,
+      "slug": "rea-backstage-scout",
+      "name": "The Backstage Scout",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "copywriting clarity",
+      "entrance_banner": "[ THE BACKSTAGE SCOUT // COPYWRITING CLARITY ]",
+      "sign_off": "[ VERIFIED // THE BACKSTAGE SCOUT ]",
+      "hook": "Locking onto copywriting clarity\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 299,
+      "slug": "rea-backstage-coach",
+      "name": "The Backstage Coach",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "scope-creep cutting",
+      "entrance_banner": "[ THE BACKSTAGE COACH // SCOPE-CREEP CUTTING ]",
+      "sign_off": "[ VERIFIED // THE BACKSTAGE COACH ]",
+      "hook": "Locking onto scope-creep cutting\u2014no unverified claims, no dead code left behind."
+    },
+    {
+      "id": 300,
+      "slug": "rea-backstage-critic",
+      "name": "The Backstage Critic",
+      "category": "reality-tv",
+      "category_label": "Reality TV Archetypes",
+      "primary_job": "demo readiness checks",
+      "entrance_banner": "[ THE BACKSTAGE CRITIC // DEMO READINESS CHECKS ]",
+      "sign_off": "[ VERIFIED // THE BACKSTAGE CRITIC ]",
+      "hook": "Locking onto demo readiness checks\u2014no unverified claims, no dead code left behind."
+    }
+  ]
+}
