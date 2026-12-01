@@ -1,5 +1,7 @@
 # Agent Router — The Zero-Mercy Gatekeeper Suite (Full Cast)
 
+> **Inspired by:** *Norbit*
+
 ## Agent Routing Rules
 | Trigger / Task | Agent File | Linked Skill |
 | :--- | :--- | :--- |

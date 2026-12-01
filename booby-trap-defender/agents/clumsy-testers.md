@@ -1,4 +1,6 @@
 # Agent: The Clumsy Testers (Chaotic QA)
+
+> **Inspired by:** Harry & Marv (*Home Alone*)
 ```yaml
 clicks_out_of_order: true
 ```

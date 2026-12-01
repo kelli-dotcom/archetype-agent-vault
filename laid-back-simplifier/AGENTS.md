@@ -1,5 +1,7 @@
 # Agent Router — The Laid-Back Simplifier Suite (Full Cast)
 
+> **Inspired by:** *Friday*
+
 ## Agent Routing Rules
 | Trigger / Task | Agent File | Linked Skill |
 | :--- | :--- | :--- |

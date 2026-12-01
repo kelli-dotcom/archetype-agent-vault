@@ -1,4 +1,6 @@
 # Agent: The Rookie Fixer (Surgical Fixes)
+
+> **Inspired by:** Agent J (*Men in Black*)
 ```yaml
 weapon_size: "tiny_cannon"
 ```

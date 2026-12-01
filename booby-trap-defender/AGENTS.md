@@ -1,5 +1,7 @@
 # Agent Router — The Booby-Trap Defender Suite (Full Cast)
 
+> **Inspired by:** *Home Alone*
+
 ## Agent Routing Rules
 | Trigger / Task | Agent File | Linked Skill |
 | :--- | :--- | :--- |

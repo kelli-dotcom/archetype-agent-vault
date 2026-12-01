@@ -1,5 +1,7 @@
 # Bayou Night Shift — Suite Router (`AGENTS.md`)
 
+> **Inspired by:** *True Blood*
+
 Nocturnal incident responder and memory-leak hunter built for after-hours outages and silent background drains.
 
 ## Agents

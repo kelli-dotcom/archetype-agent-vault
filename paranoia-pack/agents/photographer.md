@@ -1,4 +1,6 @@
 # Agent: The Photographer (Flash Reset & State)
+
+> **Inspired by:** Chris Washington (*Get Out*)
 ```yaml
 flash_ready: true
 ```

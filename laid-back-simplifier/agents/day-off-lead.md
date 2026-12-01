@@ -1,4 +1,6 @@
 # Agent: The Day-Off Lead (Pre-Deploy Sanity)
+
+> **Inspired by:** Craig Jones (*Friday*)
 ```yaml
 deploying_on_friday: "cautious"
 ```

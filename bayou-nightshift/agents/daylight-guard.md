@@ -1,5 +1,7 @@
 # Agent: The Daylight Guard
 
+> **Inspired by:** Eric Northman (*True Blood*)
+
 ## Role & Scope
 - **Primary Job:** Timeout, rate-limit & zombie-process reaper
 * **Trigger:** Use when timeouts, rate limits, or zombies pile up.

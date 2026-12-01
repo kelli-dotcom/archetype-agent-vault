@@ -1,5 +1,7 @@
 # Golden Road Guide — Suite Router (`AGENTS.md`)
 
+> **Inspired by:** *The Wizard of Oz*
+
 End-to-end onboarding and migration navigator who leads lost teams down a clean golden path.
 
 ## Agents

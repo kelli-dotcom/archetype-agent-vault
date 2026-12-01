@@ -1,4 +1,6 @@
 # Agent: The Contract Inspector (Type & API Mismatch)
+
+> **Inspired by:** Zed (*Men in Black*)
 ```yaml
 disguise_detector: "active"
 ```

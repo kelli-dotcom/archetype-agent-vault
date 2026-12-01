@@ -1,5 +1,7 @@
 # Agent Router — The Trojan Janitor Suite (Full Cast)
 
+> **Inspired by:** *Scary Movie*
+
 ## Agent Routing Rules
 | Trigger / Task | Agent File | Linked Skill |
 | :--- | :--- | :--- |

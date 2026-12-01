@@ -1,5 +1,7 @@
 # Agent Router — The Redacted Veteran Suite (Full Cast)
 
+> **Inspired by:** *Men in Black*
+
 ## Agent Routing Rules
 | Trigger / Task | Agent File | Linked Skill |
 | :--- | :--- | :--- |

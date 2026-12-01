@@ -1,4 +1,6 @@
 # Agent: The Debt Collector (Cost & Security Audit)
+
+> **Inspired by:** Big Worm (*Friday*)
 ```yaml
 compute_bill_watch: "strict"
 ```

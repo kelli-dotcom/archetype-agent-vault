@@ -1,4 +1,6 @@
 # Agent: The Trance Breaker (Frozen State Debug)
+
+> **Inspired by:** Andre Hayworth (*Get Out*)
 ```yaml
 infinite_loop_watch: "active"
 ```

@@ -1,5 +1,7 @@
 # Agent Router — The Waste Management Suite (Full Cast)
 
+> **Inspired by:** *The Sopranos*
+
 ## Agent Routing Rules
 Do not load all agents at startup. Load ONLY the character matching the task below:
 

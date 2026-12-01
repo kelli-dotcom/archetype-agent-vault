@@ -1,5 +1,7 @@
 # Agent Router — The Paranoia Pack (Full Cast)
 
+> **Inspired by:** *Get Out*
+
 ## Agent Routing Rules
 | Trigger / Task | Agent File | Linked Skill |
 | :--- | :--- | :--- |

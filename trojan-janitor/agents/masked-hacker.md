@@ -1,4 +1,6 @@
 # Agent: The Masked Red-Teamer (Security)
+
+> **Inspired by:** Ghostface (*Scary Movie*)
 ```yaml
 call_origin: "inside_the_repo"
 ```
